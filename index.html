@@ -1,0 +1,4393 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PUNN Investor | The Ultimate Investment Guidebook</title>
+  <meta name="description"
+    content="คู่มือลงทุนหุ้นต่างประเทศฉบับสมบูรณ์ในรูปแบบ Interactive Guidebook ที่รวมทุกสิ่งที่คุณต้องรู้ไว้ในที่เดียว">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&family=IBM+Plex+Sans+Thai:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+  <style>
+    :root {
+      --primary: #FF6B35;
+      --secondary: #F7931E;
+      --accent: #4ECDC4;
+      --dark: #2C3E50;
+      --light-bg: #F8F9FA;
+      --white: #FFFFFF;
+      --gray: #828a92;
+      --gradient-primary: linear-gradient(135deg, var(--secondary) 0%, var(--primary) 100%);
+      --shadow-md: 0 10px 30px rgba(44, 62, 80, 0.1);
+      --border-radius: 15px;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      font-size: 16px;
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+      -ms-text-size-adjust: 100%;
+    }
+
+    body {
+      font-family: 'IBM Plex Sans Thai', 'Prompt', sans-serif;
+      color: var(--dark);
+      background: #ffffff;
+      overflow: hidden;
+      position: relative;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      text-rendering: optimizeLegibility;
+    }
+
+    /* Animated Visual Filter */
+    body::before {
+      content: '';
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background:
+        radial-gradient(circle at 20% 80%, rgba(255, 107, 53, 0.15) 0%, transparent 40%),
+        radial-gradient(circle at 80% 20%, rgba(78, 205, 196, 0.12) 0%, transparent 40%),
+        radial-gradient(circle at 40% 40%, rgba(247, 147, 30, 0.1) 0%, transparent 40%),
+        radial-gradient(circle at 60% 70%, rgba(120, 119, 198, 0.08) 0%, transparent 40%);
+      animation: colorShift 25s ease-in-out infinite;
+      z-index: -1;
+    }
+
+    body::after {
+      content: '';
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background:
+        linear-gradient(45deg, rgba(255, 107, 53, 0.05) 0%, transparent 25%, rgba(78, 205, 196, 0.05) 50%, transparent 75%, rgba(247, 147, 30, 0.05) 100%);
+      animation: gradientShift 30s ease-in-out infinite;
+      z-index: -1;
+    }
+
+    @keyframes colorShift {
+      0% {
+        background:
+          radial-gradient(circle at 20% 80%, rgba(255, 107, 53, 0.08) 0%, transparent 60%),
+          radial-gradient(circle at 80% 20%, rgba(78, 205, 196, 0.06) 0%, transparent 60%),
+          radial-gradient(circle at 40% 40%, rgba(247, 147, 30, 0.04) 0%, transparent 60%),
+          radial-gradient(circle at 60% 70%, rgba(120, 119, 198, 0.03) 0%, transparent 60%);
+      }
+
+      16% {
+        background:
+          radial-gradient(circle at 25% 75%, rgba(255, 107, 53, 0.06) 0%, transparent 60%),
+          radial-gradient(circle at 75% 25%, rgba(78, 205, 196, 0.08) 0%, transparent 60%),
+          radial-gradient(circle at 45% 35%, rgba(247, 147, 30, 0.05) 0%, transparent 60%),
+          radial-gradient(circle at 65% 65%, rgba(120, 119, 198, 0.04) 0%, transparent 60%);
+      }
+
+      33% {
+        background:
+          radial-gradient(circle at 30% 70%, rgba(255, 107, 53, 0.04) 0%, transparent 60%),
+          radial-gradient(circle at 70% 30%, rgba(78, 205, 196, 0.03) 0%, transparent 60%),
+          radial-gradient(circle at 50% 30%, rgba(247, 147, 30, 0.08) 0%, transparent 60%),
+          radial-gradient(circle at 70% 60%, rgba(120, 119, 198, 0.06) 0%, transparent 60%);
+      }
+
+      50% {
+        background:
+          radial-gradient(circle at 35% 65%, rgba(255, 107, 53, 0.03) 0%, transparent 60%),
+          radial-gradient(circle at 65% 35%, rgba(78, 205, 196, 0.04) 0%, transparent 60%),
+          radial-gradient(circle at 55% 25%, rgba(247, 147, 30, 0.06) 0%, transparent 60%),
+          radial-gradient(circle at 75% 55%, rgba(120, 119, 198, 0.08) 0%, transparent 60%);
+      }
+
+      66% {
+        background:
+          radial-gradient(circle at 40% 60%, rgba(255, 107, 53, 0.05) 0%, transparent 60%),
+          radial-gradient(circle at 60% 40%, rgba(78, 205, 196, 0.06) 0%, transparent 60%),
+          radial-gradient(circle at 60% 20%, rgba(247, 147, 30, 0.04) 0%, transparent 60%),
+          radial-gradient(circle at 80% 50%, rgba(120, 119, 198, 0.03) 0%, transparent 60%);
+      }
+
+      83% {
+        background:
+          radial-gradient(circle at 15% 85%, rgba(255, 107, 53, 0.07) 0%, transparent 60%),
+          radial-gradient(circle at 85% 15%, rgba(78, 205, 196, 0.05) 0%, transparent 60%),
+          radial-gradient(circle at 35% 45%, rgba(247, 147, 30, 0.03) 0%, transparent 60%),
+          radial-gradient(circle at 55% 75%, rgba(120, 119, 198, 0.04) 0%, transparent 60%);
+      }
+
+      100% {
+        background:
+          radial-gradient(circle at 20% 80%, rgba(255, 107, 53, 0.08) 0%, transparent 60%),
+          radial-gradient(circle at 80% 20%, rgba(78, 205, 196, 0.06) 0%, transparent 60%),
+          radial-gradient(circle at 40% 40%, rgba(247, 147, 30, 0.04) 0%, transparent 60%),
+          radial-gradient(circle at 60% 70%, rgba(120, 119, 198, 0.03) 0%, transparent 60%);
+      }
+    }
+
+    @keyframes gradientShift {
+      0% {
+        background: linear-gradient(0deg, rgba(255, 107, 53, 0.02) 0%, rgba(78, 205, 196, 0.03) 25%, rgba(247, 147, 30, 0.02) 50%, rgba(120, 119, 198, 0.01) 75%, transparent 100%);
+      }
+
+      20% {
+        background: linear-gradient(72deg, rgba(78, 205, 196, 0.03) 0%, rgba(247, 147, 30, 0.02) 25%, rgba(120, 119, 198, 0.02) 50%, rgba(255, 107, 53, 0.01) 75%, transparent 100%);
+      }
+
+      40% {
+        background: linear-gradient(144deg, rgba(247, 147, 30, 0.02) 0%, rgba(120, 119, 198, 0.03) 25%, rgba(255, 107, 53, 0.02) 50%, rgba(78, 205, 196, 0.01) 75%, transparent 100%);
+      }
+
+      60% {
+        background: linear-gradient(216deg, rgba(120, 119, 198, 0.03) 0%, rgba(255, 107, 53, 0.02) 25%, rgba(78, 205, 196, 0.02) 50%, rgba(247, 147, 30, 0.01) 75%, transparent 100%);
+      }
+
+      80% {
+        background: linear-gradient(288deg, rgba(255, 107, 53, 0.02) 0%, rgba(78, 205, 196, 0.01) 25%, rgba(247, 147, 30, 0.03) 50%, rgba(120, 119, 198, 0.02) 75%, transparent 100%);
+      }
+
+      100% {
+        background: linear-gradient(360deg, rgba(255, 107, 53, 0.02) 0%, rgba(78, 205, 196, 0.03) 25%, rgba(247, 147, 30, 0.02) 50%, rgba(120, 119, 198, 0.01) 75%, transparent 100%);
+      }
+    }
+
+    /* Floating particles */
+    .particles {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    .particle {
+      position: absolute;
+      background: radial-gradient(circle, rgba(59, 130, 246, 0.8) 0%, transparent 50%);
+      border-radius: 50%;
+      animation: sparkle 4s infinite;
+    }
+
+    .sparkle-1 {
+      width: 3px;
+      height: 3px;
+      top: 20%;
+      left: 15%;
+      animation-delay: 0s;
+    }
+
+    .sparkle-2 {
+      width: 4px;
+      height: 4px;
+      top: 60%;
+      left: 25%;
+      animation-delay: 0.5s;
+    }
+
+    .sparkle-3 {
+      width: 2px;
+      height: 2px;
+      top: 40%;
+      left: 70%;
+      animation-delay: 1s;
+    }
+
+    .sparkle-4 {
+      width: 5px;
+      height: 5px;
+      top: 80%;
+      left: 60%;
+      animation-delay: 1.5s;
+    }
+
+    .sparkle-5 {
+      width: 3px;
+      height: 3px;
+      top: 30%;
+      left: 80%;
+      animation-delay: 2s;
+    }
+
+    .sparkle-6 {
+      width: 4px;
+      height: 4px;
+      top: 70%;
+      left: 10%;
+      animation-delay: 2.5s;
+    }
+
+    .sparkle-7 {
+      width: 2px;
+      height: 2px;
+      top: 50%;
+      left: 45%;
+      animation-delay: 3s;
+    }
+
+    .sparkle-8 {
+      width: 3px;
+      height: 3px;
+      top: 10%;
+      left: 55%;
+      animation-delay: 3.5s;
+    }
+
+    .particle:nth-child(2n) {
+      background: radial-gradient(circle, rgba(255, 107, 53, 0.8) 0%, transparent 50%);
+    }
+
+    .particle:nth-child(3n) {
+      background: radial-gradient(circle, rgba(78, 205, 196, 0.8) 0%, transparent 50%);
+    }
+
+    .particle:nth-child(4n) {
+      background: radial-gradient(circle, rgba(247, 147, 30, 0.8) 0%, transparent 50%);
+    }
+
+    @keyframes sparkle {
+
+      0%,
+      100% {
+        opacity: 0;
+        transform: scale(0) rotate(0deg);
+      }
+
+      50% {
+        opacity: 1;
+        transform: scale(1) rotate(180deg);
+      }
+    }
+
+    main#scroll-container {
+      width: 100%;
+      height: 100vh;
+      overflow-y: scroll;
+      scroll-snap-type: y mandatory;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+    }
+
+    main#scroll-container::-webkit-scrollbar {
+      display: none;
+    }
+
+    .page {
+      width: 100%;
+      height: 100vh;
+      scroll-snap-align: start;
+      scroll-snap-stop: always;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 40px 20px;
+      overflow: hidden;
+    }
+
+    /* Different visual filters for each page */
+    #mascot-intro::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 150%;
+      height: 150%;
+      background: linear-gradient(135deg, rgba(102, 126, 234, 0.08) 0%, rgba(118, 75, 162, 0.06) 100%);
+      z-index: 0;
+    }
+
+    #what-is-stock::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(135deg, rgba(240, 147, 251, 0.08) 0%, rgba(245, 87, 108, 0.06) 100%);
+      z-index: 0;
+    }
+
+    #money-intro::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(135deg, rgba(79, 172, 254, 0.08) 0%, rgba(0, 242, 254, 0.06) 100%);
+      z-index: 0;
+    }
+
+    #apps::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(135deg, rgba(67, 233, 123, 0.08) 0%, rgba(56, 249, 215, 0.06) 100%);
+      z-index: 0;
+    }
+
+    #investor-types::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(135deg, rgba(247, 112, 154, 0.08) 0%, rgba(254, 225, 64, 0.06) 100%);
+      z-index: 0;
+    }
+
+    #international-trading::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(135deg, rgba(168, 237, 234, 0.08) 0%, rgba(254, 214, 227, 0.06) 100%);
+      z-index: 0;
+    }
+
+    #tax-guide::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(135deg, rgba(255, 236, 210, 0.08) 0%, rgba(252, 182, 159, 0.06) 100%);
+      z-index: 0;
+    }
+
+    #stock-selection::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(135deg, rgba(255, 154, 158, 0.08) 0%, rgba(254, 207, 239, 0.06) 100%);
+      z-index: 0;
+    }
+
+    #risk-management::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(135deg, rgba(161, 140, 209, 0.08) 0%, rgba(251, 194, 235, 0.06) 100%);
+      z-index: 0;
+    }
+
+
+    /* ===== MODAL ===== */
+    .modal {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.6);
+      backdrop-filter: blur(10px);
+      z-index: 1000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      visibility: hidden;
+      transition: all 0.3s ease;
+    }
+
+    .modal.active {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .modal-content {
+      background: rgba(255, 255, 255, 0.98);
+      backdrop-filter: blur(20px);
+      border: 1px solid rgba(0, 0, 0, 0.08);
+      border-radius: 30px;
+      padding: 50px;
+      max-width: 700px;
+      width: 90%;
+      max-height: 85vh;
+      overflow-y: auto;
+      transform: scale(0.8) translateY(50px);
+      transition: transform 0.3s ease;
+      box-shadow: 0 50px 100px rgba(0, 0, 0, 0.3);
+    }
+
+    .modal.active .modal-content {
+      transform: scale(1) translateY(0);
+    }
+
+    @keyframes modalSlideIn {
+      from {
+        transform: translateY(-50px);
+        opacity: 0;
+      }
+
+      to {
+        transform: translateY(0);
+        opacity: 1;
+      }
+    }
+
+    .close-btn {
+      position: absolute;
+      top: 15px;
+      right: 20px;
+      font-size: 28px;
+      font-weight: bold;
+      cursor: pointer;
+      color: #aaa;
+      transition: color 0.3s;
+    }
+
+    .close-btn:hover {
+      color: var(--primary);
+    }
+
+    /* Emoji Decorations */
+    .emoji-decorations {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    .emoji {
+      position: absolute;
+      font-size: 2rem;
+      opacity: 0.3;
+      animation: floatEmoji 6s ease-in-out infinite;
+      user-select: none;
+    }
+
+    .emoji:nth-child(2n) {
+      animation-duration: 8s;
+      animation-direction: reverse;
+    }
+
+    .emoji:nth-child(3n) {
+      animation-duration: 7s;
+      opacity: 0.2;
+    }
+
+    @keyframes floatEmoji {
+
+      0%,
+      100% {
+        transform: translateY(0px) rotate(0deg);
+        opacity: 0.3;
+      }
+
+      50% {
+        transform: translateY(-15px) rotate(5deg);
+        opacity: 0.6;
+      }
+    }
+
+    @keyframes pulse {
+
+      0%,
+      100% {
+        transform: scale(1);
+      }
+
+      50% {
+        transform: scale(1.2);
+      }
+    }
+
+    .side-nav {
+      position: fixed;
+      top: 50%;
+      left: 30px;
+      transform: translateY(-50%);
+      z-index: 1001;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .side-nav a {
+      width: 12px;
+      height: 12px;
+      background: rgba(44, 62, 80, 0.2);
+      border-radius: 50%;
+      transition: all 0.3s ease;
+      position: relative;
+    }
+
+    .side-nav a:hover {
+      background: var(--primary);
+      transform: scale(1.2);
+    }
+
+    .side-nav a.active {
+      background: var(--primary);
+      transform: scale(1.5);
+      box-shadow: 0 0 15px var(--primary);
+    }
+
+    .side-nav a .tooltip {
+      position: absolute;
+      left: 25px;
+      top: 50%;
+      transform: translateY(-50%);
+      background: var(--dark);
+      color: var(--white);
+      padding: 5px 12px;
+      border-radius: 5px;
+      font-size: 14px;
+      white-space: nowrap;
+      opacity: 0;
+      visibility: hidden;
+      transition: all 0.3s ease;
+    }
+
+    .side-nav a:hover .tooltip {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .content-wrapper {
+      max-width: 1200px;
+      width: 100%;
+      text-align: center;
+      z-index: 2;
+      padding: 0 20px;
+    }
+
+    .section-header {
+      margin-bottom: 50px;
+      margin-top: 20px;
+    }
+
+    .section-header h2 {
+      font-size: 2.8rem;
+      font-weight: 700;
+      margin-bottom: 15px;
+      color: var(--dark);
+      text-shadow: 0 1px 3px rgba(255, 255, 255, 0.8);
+    }
+
+    .section-header p {
+      font-size: 1.1rem;
+      color: #555;
+      max-width: 700px;
+      margin: 0 auto;
+      text-shadow: 0 1px 2px rgba(255, 255, 255, 0.8);
+    }
+
+    .fade-in {
+      opacity: 1;
+      transform: translateY(0);
+      transition: all 0.3s ease;
+    }
+
+    .stagger-children>* {
+      opacity: 1;
+      transform: translateY(0);
+      transition: all 0.3s ease;
+    }
+
+    .active .stagger-children>*:nth-child(5) {
+      opacity: 1;
+      transform: translateY(0);
+      transition-delay: 0.7s;
+    }
+
+    .active .stagger-children>*:nth-child(6) {
+      opacity: 1;
+      transform: translateY(0);
+      transition-delay: 0.8s;
+    }
+
+    .active .stagger-children>*:nth-child(7) {
+      opacity: 1;
+      transform: translateY(0);
+      transition-delay: 0.9s;
+    }
+
+    .active .stagger-children>*:nth-child(8) {
+      opacity: 1;
+      transform: translateY(0);
+      transition-delay: 1.0s;
+    }
+
+
+    #hero {
+      background: var(--gradient-primary);
+      color: white;
+      position: relative;
+      overflow: hidden;
+    }
+
+    #hero::before {
+      content: '';
+      position: absolute;
+      top: -50%;
+      left: -50%;
+      width: 200%;
+      height: 200%;
+      background:
+        radial-gradient(circle at 30% 70%, rgba(255, 255, 255, 0.1) 0%, transparent 50%),
+        radial-gradient(circle at 70% 30%, rgba(78, 205, 196, 0.2) 0%, transparent 50%);
+      animation: heroBackground 15s linear infinite;
+      z-index: 0;
+    }
+
+    @keyframes heroBackground {
+      0% {
+        transform: rotate(0deg);
+      }
+
+      100% {
+        transform: rotate(360deg);
+      }
+    }
+
+    #hero .content-wrapper {
+      position: relative;
+      z-index: 2;
+    }
+
+    #hero .hero-title {
+      font-size: 4rem;
+      color: var(--white);
+      text-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+      animation: titleGlow 3s ease-in-out infinite alternate;
+    }
+
+    @keyframes titleGlow {
+      0% {
+        text-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+      }
+
+      100% {
+        text-shadow: 0 2px 20px rgba(255, 255, 255, 0.3), 0 0 30px rgba(255, 107, 53, 0.4);
+      }
+    }
+
+    .mascot-wrapper {
+      position: relative;
+      display: inline-block;
+      margin-bottom: 20px;
+    }
+
+    .mascot-wrapper::before {
+      content: '';
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 100%;
+      height: 100%;
+      background: rgba(255, 255, 255, 0.95);
+      border-radius: 50%;
+      z-index: -1;
+      box-shadow: 0 0 40px rgba(255, 255, 255, 0.8);
+      animation: mascotGlow 3s ease-in-out infinite alternate;
+    }
+
+    #hero .mascot {
+      width: 500px;
+      animation: floatAnimation 4s ease-in-out infinite;
+      filter: drop-shadow(0 10px 15px rgba(0, 0, 0, 0.2));
+      transition: transform 0.3s ease;
+      position: relative;
+      z-index: 1;
+    }
+
+    @keyframes mascotGlow {
+      0% {
+        box-shadow: 0 0 20px rgba(255, 255, 255, 0.3);
+        transform: translate(-50%, -50%) scale(1);
+      }
+
+      100% {
+        box-shadow: 0 0 40px rgba(255, 255, 255, 0.7);
+        transform: translate(-50%, -50%) scale(1.05);
+      }
+    }
+
+    #hero .mascot:hover {
+      transform: scale(1.05) translateY(-5px);
+    }
+
+    @keyframes floatAnimation {
+
+      0%,
+      100% {
+        transform: translateY(0);
+      }
+
+      50% {
+        transform: translateY(-15px);
+      }
+    }
+
+    /* Enhanced 3D Icon Animations */
+    @keyframes floatInFromLeft {
+      0% {
+        opacity: 0;
+        transform: translateX(-100px) translateY(20px) scale(0.8) rotate(-30deg);
+      }
+
+      100% {
+        opacity: 1;
+        transform: translateX(0) translateY(0) scale(1) rotate(0deg);
+      }
+    }
+
+    @keyframes floatInFromRight {
+      0% {
+        opacity: 0;
+        transform: translateX(100px) translateY(20px) scale(0.8) rotate(30deg);
+      }
+
+      100% {
+        opacity: 1;
+        transform: translateX(0) translateY(0) scale(1) rotate(0deg);
+      }
+    }
+
+    @keyframes floatInFromTop {
+      0% {
+        opacity: 0;
+        transform: translateY(-100px) scale(0.8) rotate(-20deg);
+      }
+
+      100% {
+        opacity: 1;
+        transform: translateY(0) scale(1) rotate(0deg);
+      }
+    }
+
+    @keyframes floatInFromBottom {
+      0% {
+        opacity: 0;
+        transform: translateY(100px) scale(0.8) rotate(20deg);
+      }
+
+      100% {
+        opacity: 1;
+        transform: translateY(0) scale(1) rotate(0deg);
+      }
+    }
+
+    /* Enhanced Floating icon base styles */
+    .floating-icon {
+      opacity: 0;
+      pointer-events: none;
+      z-index: 1 !important;
+      position: absolute;
+    }
+
+    .floating-icon img {
+      animation: gentleFloat 4s ease-in-out infinite;
+      transition: transform 0.3s ease;
+      max-width: 60px !important;
+      max-height: 60px !important;
+      width: auto !important;
+      height: auto !important;
+      opacity: 0.7 !important;
+      filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.2)) !important;
+    }
+
+    @keyframes gentleFloat {
+
+      0%,
+      100% {
+        transform: translateY(0px) rotate(0deg);
+      }
+
+      50% {
+        transform: translateY(-8px) rotate(2deg);
+      }
+    }
+
+    /* Specific positioning adjustments to avoid text overlap */
+    .floating-icon[style*="top: 20%"] {
+      top: 8% !important;
+    }
+
+    .floating-icon[style*="top: 15%"] {
+      top: 5% !important;
+    }
+
+    .floating-icon[style*="bottom: 20%"] {
+      bottom: 8% !important;
+    }
+
+    .floating-icon[style*="left: 5%"] {
+      left: 2% !important;
+    }
+
+    .floating-icon[style*="right: 8%"] {
+      right: 3% !important;
+    }
+
+    .floating-icon[style*="right: 12%"] {
+      right: 5% !important;
+    }
+
+    #hero .section-subtitle {
+      font-size: 1.2rem;
+      margin-top: 20px;
+      opacity: 0.9;
+      animation: subtitleFade 2s ease-in-out;
+    }
+
+    @keyframes subtitleFade {
+      0% {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+
+      100% {
+        opacity: 0.9;
+        transform: translateY(0);
+      }
+    }
+
+    .bg-glow {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 800px;
+      height: 800px;
+      background: radial-gradient(circle, rgba(255, 107, 53, 0.1) 0%, rgba(255, 107, 53, 0) 60%);
+      transform: translate(-50%, -50%);
+      z-index: 0;
+    }
+
+    #mascot-intro .content-wrapper {
+      max-width: 1200px;
+      display: grid;
+      grid-template-columns: 1fr 1.5fr;
+      align-items: center;
+      gap: 60px;
+      text-align: left;
+    }
+
+    #mascot-intro .mascot-large {
+      width: 300%;
+      max-width: 450px;
+      animation: floatAnimation 4s ease-in-out infinite 1s;
+    }
+
+    #mascot-intro .text-content h2 {
+      font-size: 3.2rem;
+      font-weight: 700;
+      line-height: 1.2;
+    }
+
+    #mascot-intro .text-content p {
+      font-size: 1.4rem;
+      color: #555;
+      margin-bottom: 25px;
+      text-shadow: 0 1px 2px rgba(255, 255, 255, 0.8);
+      line-height: 1.6;
+    }
+
+    #mascot-intro .text-content h2 {
+      color: var(--dark);
+      text-shadow: 0 1px 3px rgba(255, 255, 255, 0.8);
+    }
+
+    #mascot-intro .highlight {
+      color: var(--primary);
+      font-weight: 500;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.95);
+      border-radius: var(--border-radius);
+      padding: 30px;
+      box-shadow: var(--shadow-md);
+      text-align: left;
+      height: 100%;
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+      position: relative;
+      overflow: hidden;
+      cursor: pointer;
+      background-image:
+        linear-gradient(135deg, rgba(255, 107, 53, 0.05) 0%, transparent 50%),
+        linear-gradient(45deg, rgba(78, 205, 196, 0.05) 0%, transparent 50%);
+    }
+
+    .card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+      transition: left 0.6s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-8px) scale(1.02);
+      box-shadow: 0 20px 40px rgba(44, 62, 80, 0.15);
+      border-color: rgba(255, 107, 53, 0.3);
+    }
+
+    .card:hover::before {
+      left: 100%;
+    }
+
+    .card:hover .card-icon {
+      transform: scale(1.2) rotate(5deg);
+      filter: drop-shadow(0 5px 10px rgba(255, 107, 53, 0.3));
+    }
+
+    .card:active {
+      transform: translateY(-6px) scale(1.01);
+    }
+
+
+    .card-icon {
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+      display: inline-block;
+      transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+      animation: iconFloat 3s ease-in-out infinite;
+      filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.1));
+    }
+
+    @keyframes iconFloat {
+
+      0%,
+      100% {
+        transform: translateY(0px);
+      }
+
+      50% {
+        transform: translateY(-3px);
+      }
+    }
+
+    .card-title {
+      font-size: 1.6rem;
+      font-weight: 700;
+      margin-bottom: 15px;
+      color: var(--dark);
+      transition: color 0.3s ease;
+      position: relative;
+    }
+
+    .card:hover .card-title {
+      color: var(--primary);
+    }
+
+    .card-description {
+      font-size: 1.05rem;
+      color: #555;
+      line-height: 1.6;
+      transition: color 0.3s ease;
+    }
+
+    .card:hover .card-description {
+      color: #333;
+    }
+
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 30px;
+      width: 100%;
+      margin-top: 50px;
+    }
+
+    .apps-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 30px;
+      width: 100%;
+      margin-top: 50px;
+    }
+
+    .app-card h3 {
+      font-size: 1.5rem;
+      margin: 15px 0 10px;
+    }
+
+    .app-card .logo-placeholder {
+      width: 60px;
+      height: 60px;
+      background: #ddd;
+      border-radius: 12px;
+      display: grid;
+      place-items: center;
+      font-weight: bold;
+      color: #666;
+      font-size: 1.5rem;
+    }
+
+    .pros-cons ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .pros-cons li {
+      padding-left: 25px;
+      position: relative;
+      margin-bottom: 8px;
+    }
+
+    .pros-cons li::before {
+      position: absolute;
+      left: 0;
+      top: 2px;
+      font-weight: bold;
+    }
+
+    .pros li::before {
+      content: '✅';
+    }
+
+    .cons li::before {
+      content: '❌';
+    }
+
+    #bidask {
+      background: linear-gradient(135deg, #2C3E50 0%, #34495e 100%);
+      color: white;
+    }
+
+    #bidask .section-header h2 {
+      color: white;
+      text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+    }
+
+    #bidask .section-header p {
+      color: rgba(255, 255, 255, 0.9);
+      text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+    }
+
+    .bidask-container {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 30px;
+      background: linear-gradient(135deg, #34495e 0%, #2C3E50 100%);
+      padding: 30px;
+      border-radius: var(--border-radius);
+      width: 100%;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .order-side h3 {
+      font-size: 1.2rem;
+      margin-bottom: 15px;
+      border-bottom: 2px solid;
+      padding-bottom: 10px;
+    }
+
+    .bid-side h3 {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .ask-side h3 {
+      border-color: #E74C3C;
+      color: #E74C3C;
+    }
+
+    .order-table {
+      width: 100%;
+    }
+
+    .order-table th,
+    .order-table td {
+      padding: 10px 5px;
+      text-align: right;
+    }
+
+    #last-price-display {
+      text-align: center;
+      margin: 30px 0;
+      padding: 20px;
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 15px;
+      backdrop-filter: blur(10px);
+    }
+
+    .price-label {
+      font-size: 1rem;
+      color: rgba(255, 255, 255, 0.8);
+      margin-bottom: 5px;
+    }
+
+    .price-value {
+      font-size: 3rem;
+      font-weight: 700;
+      transition: all 0.3s ease;
+      text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+    }
+
+    .price-change {
+      font-size: 1.2rem;
+      font-weight: 500;
+      margin-top: 5px;
+      transition: all 0.3s ease;
+    }
+
+    .price-up {
+      color: var(--accent) !important;
+      animation: priceFlash 0.5s ease;
+    }
+
+    .price-down {
+      color: #E74C3C !important;
+      animation: priceFlash 0.5s ease;
+    }
+
+    @keyframes priceFlash {
+
+      0%,
+      100% {
+        transform: scale(1);
+      }
+
+      50% {
+        transform: scale(1.05);
+      }
+    }
+
+    .market-status {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 20px;
+      font-size: 0.9rem;
+      color: rgba(255, 255, 255, 0.7);
+    }
+
+    .status-indicator {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #E74C3C;
+    }
+
+    .status-indicator.active {
+      background: var(--accent);
+      animation: pulse 2s infinite;
+    }
+
+    .order-row {
+      transition: all 0.3s ease;
+    }
+
+    .order-row.highlight {
+      background: rgba(255, 255, 255, 0.1);
+      animation: rowHighlight 0.5s ease;
+    }
+
+    @keyframes rowHighlight {
+
+      0%,
+      100% {
+        background: rgba(255, 255, 255, 0.1);
+      }
+
+      50% {
+        background: rgba(255, 255, 255, 0.2);
+      }
+    }
+
+    .bidask-controls {
+      text-align: center;
+      margin-top: 30px;
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+    }
+
+    .bidask-btn {
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.15) 0%, rgba(255, 255, 255, 0.05) 100%);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      color: white;
+      padding: 12px 24px;
+      border-radius: 10px;
+      cursor: pointer;
+      font-weight: 500;
+      transition: all 0.3s ease;
+      backdrop-filter: blur(10px);
+    }
+
+    .bidask-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 5px 15px rgba(255, 107, 53, 0.4);
+    }
+
+    .buy-btn {
+      background: linear-gradient(135deg, rgba(78, 205, 196, 0.2) 0%, rgba(78, 205, 196, 0.1) 100%);
+      border-color: var(--accent);
+    }
+
+    .buy-btn:hover {
+      background: linear-gradient(135deg, rgba(78, 205, 196, 0.8) 0%, rgba(78, 205, 196, 0.6) 100%);
+      box-shadow: 0 5px 15px rgba(78, 205, 196, 0.4);
+    }
+
+    .sell-btn {
+      background: linear-gradient(135deg, rgba(231, 76, 60, 0.2) 0%, rgba(231, 76, 60, 0.1) 100%);
+      border-color: #E74C3C;
+    }
+
+    .sell-btn:hover {
+      background: linear-gradient(135deg, rgba(231, 76, 60, 0.8) 0%, rgba(231, 76, 60, 0.6) 100%);
+      box-shadow: 0 5px 15px rgba(231, 76, 60, 0.4);
+    }
+
+    .bidask-controls {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      margin-top: 25px;
+    }
+
+    .highlight-box {
+      background: linear-gradient(135deg, rgba(255, 107, 53, 0.1) 0%, rgba(255, 255, 255, 0.9) 100%);
+      border-left: 4px solid var(--primary);
+      padding: 25px;
+      margin-top: 40px;
+      border-radius: 15px;
+      text-align: left;
+      box-shadow: 0 8px 25px rgba(255, 107, 53, 0.15);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .highlight-box::before {
+      content: '';
+      position: absolute;
+      top: -50%;
+      right: -50%;
+      width: 100%;
+      height: 100%;
+      background: radial-gradient(circle, rgba(255, 107, 53, 0.1) 0%, transparent 70%);
+      animation: highlightGlow 3s ease-in-out infinite alternate;
+    }
+
+    @keyframes highlightGlow {
+      0% {
+        opacity: 0.3;
+      }
+
+      100% {
+        opacity: 0.7;
+      }
+    }
+
+    .stock-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+      width: 100%;
+      margin-top: 50px;
+    }
+
+    .stock-placeholder {
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.95) 0%, rgba(248, 249, 250, 0.95) 100%);
+      border-radius: var(--border-radius);
+      padding: 20px;
+      text-align: center;
+      box-shadow: var(--shadow-md);
+      transition: all 0.3s ease;
+      border: 1px solid rgba(0, 0, 0, 0.05);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .stock-placeholder::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.4), transparent);
+      transition: left 0.6s ease;
+    }
+
+    .stock-placeholder:hover {
+      transform: translateY(-8px) scale(1.02);
+      box-shadow: 0 15px 30px rgba(44, 62, 80, 0.15);
+      border-color: rgba(255, 107, 53, 0.3);
+    }
+
+    .stock-placeholder:hover::before {
+      left: 100%;
+    }
+
+    .stock-placeholder .logo {
+      width: 50px;
+      height: 50px;
+      margin: 0 auto 15px;
+      display: grid;
+      place-items: center;
+    }
+
+    .stock-placeholder .logo img {
+      width: 40px;
+      height: 40px;
+      object-fit: contain;
+    }
+
+
+    .risk-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 50px;
+      align-items: center;
+      width: 100%;
+      text-align: left;
+    }
+
+    .progress-bar {
+      width: 100%;
+      height: 20px;
+      background: #e0e0e0;
+      border-radius: 10px;
+      margin: 10px 0;
+      overflow: hidden;
+    }
+
+    .progress-bar div {
+      width: 0;
+      height: 100%;
+      background: var(--gradient-primary);
+      border-radius: 10px;
+      transition: width 1s ease-in-out;
+    }
+
+    #footer-page {
+      background: #ffffff;
+      color: var(--dark);
+      border-top: 3px solid var(--primary);
+      position: relative;
+    }
+
+    #footer-page::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 100%;
+      background:
+        linear-gradient(90deg, transparent 0%, rgba(255, 107, 53, 0.05) 50%, transparent 100%),
+        repeating-linear-gradient(0deg,
+          transparent,
+          transparent 2px,
+          rgba(0, 0, 0, 0.03) 2px,
+          rgba(0, 0, 0, 0.03) 4px);
+      z-index: 0;
+    }
+
+    #footer-page .content-wrapper {
+      position: relative;
+      z-index: 1;
+    }
+
+    #footer-page .section-header h2,
+    #footer-page h2 {
+      color: var(--dark);
+      text-shadow: none;
+      font-family: 'IBM Plex Sans Thai', serif;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+    }
+
+    #footer-page p {
+      color: #555;
+      margin-bottom: 10px;
+      text-shadow: none;
+      line-height: 1.6;
+    }
+
+    #footer-page .highlight-box {
+      background: rgba(255, 107, 53, 0.1);
+      border-left: 4px solid var(--primary);
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    }
+
+    .story-section {
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+      border: 1px solid rgba(0, 0, 0, 0.05);
+    }
+
+    /* Enhanced Responsive Design */
+    @media (max-width: 1200px) {
+      .floating-icon {
+        display: none !important;
+      }
+    }
+
+    @media (max-width: 1024px) {
+
+      .section-header h2,
+      #hero .hero-title {
+        font-size: 2.5rem;
+      }
+
+      #mascot-intro .content-wrapper {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 40px;
+      }
+
+      #mascot-intro .mascot-large {
+        margin: 0 auto;
+        max-width: 300px;
+      }
+
+      #mascot-intro .text-content h2 {
+        font-size: 2.5rem;
+      }
+
+      #mascot-intro .text-content p {
+        font-size: 1.2rem;
+      }
+
+      .apps-grid,
+      .risk-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+      }
+
+      .stock-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 15px;
+      }
+
+      .cards-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+      }
+
+      .page {
+        padding: 40px 15px;
+      }
+    }
+
+    @media (max-width: 768px) {
+      html {
+        font-size: 14px;
+      }
+
+      .page {
+        padding: 30px 15px;
+      }
+
+      .side-nav {
+        left: 10px;
+        gap: 8px;
+      }
+
+      .side-nav a {
+        width: 8px;
+        height: 8px;
+      }
+
+      .side-nav a:hover .tooltip {
+        display: none;
+      }
+
+      .bidask-container {
+        grid-template-columns: 1fr;
+        padding: 20px;
+      }
+
+      .stock-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+      }
+
+      .cards-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+      }
+
+      .apps-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .section-header h2 {
+        font-size: 2rem;
+        line-height: 1.2;
+      }
+
+      .section-header p {
+        font-size: 1rem;
+      }
+
+      #hero .hero-title {
+        font-size: 2.2rem;
+        line-height: 1.1;
+      }
+
+      #hero .mascot {
+        width: 300px;
+      }
+
+      .card {
+        padding: 20px;
+      }
+
+      .card-title {
+        font-size: 1.3rem;
+      }
+
+      .card-description {
+        font-size: 0.95rem;
+      }
+    }
+
+    @media (max-width: 480px) {
+      html {
+        font-size: 13px;
+      }
+
+      .page {
+        padding: 20px 10px;
+      }
+
+      .section-header h2 {
+        font-size: 1.8rem;
+      }
+
+      #hero .hero-title {
+        font-size: 2rem;
+      }
+
+      #hero .mascot {
+        width: 250px;
+      }
+
+      .stock-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .side-nav {
+        left: 5px;
+        gap: 6px;
+      }
+
+      .side-nav a {
+        width: 6px;
+        height: 6px;
+      }
+
+      .card {
+        padding: 15px;
+      }
+
+      .highlight-box {
+        padding: 15px;
+        margin-top: 20px;
+      }
+
+      .bidask-container {
+        padding: 15px;
+      }
+    }
+
+    /* iPad specific adjustments */
+    @media (min-width: 768px) and (max-width: 1024px) and (orientation: portrait) {
+      .cards-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .stock-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      .floating-icon {
+        display: block !important;
+        transform: scale(0.7);
+      }
+
+      .floating-icon img {
+        max-width: 45px !important;
+        max-height: 45px !important;
+      }
+    }
+
+    @media (min-width: 768px) and (max-width: 1024px) and (orientation: landscape) {
+      .cards-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      .stock-grid {
+        grid-template-columns: repeat(4, 1fr);
+      }
+
+      .floating-icon {
+        display: block !important;
+        transform: scale(0.8);
+      }
+    }
+
+    /* Touch-friendly improvements */
+    @media (hover: none) and (pointer: coarse) {
+      .card:hover {
+        transform: none;
+        box-shadow: var(--shadow-md);
+      }
+
+      .card:active {
+        transform: scale(0.98);
+        transition: transform 0.1s ease;
+      }
+
+      .side-nav a:hover .tooltip {
+        display: none;
+      }
+
+      .floating-icon {
+        display: none !important;
+      }
+    }
+
+    /* High DPI displays */
+    @media (-webkit-min-device-pixel-ratio: 2),
+    (min-resolution: 192dpi) {
+      .floating-icon img {
+        image-rendering: -webkit-optimize-contrast;
+        image-rendering: crisp-edges;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav class="side-nav">
+    <a href="#hero" class="active"><span class="tooltip">หน้าแรก</span></a>
+    <a href="#mascot-intro"><span class="tooltip">แนะนำตัว</span></a>
+    <a href="#what-is-stock"><span class="tooltip">หุ้นคืออะไร?</span></a>
+    <a href="#money-intro"><span class="tooltip">รู้จักเงินเย็น</span></a>
+    <a href="#apps"><span class="tooltip">แอปเทรด</span></a>
+    <a href="#bidask"><span class="tooltip">กลไกตลาด</span></a>
+    <a href="#investor-types"><span class="tooltip">สไตล์นักลงทุน</span></a>
+    <a href="#international-trading"><span class="tooltip">หุ้นต่างประเทศ</span></a>
+    <a href="#tax-guide"><span class="tooltip">คู่มือภาษี</span></a>
+    <a href="#stock-selection"><span class="tooltip">การเลือกหุ้น</span></a>
+    <a href="#etf-dividend"><span class="tooltip">ETF & ปันผล</span></a>
+    <a href="#growth-stocks"><span class="tooltip">หุ้นเติบโต</span></a>
+    <a href="#risk-management"><span class="tooltip">การจัดการความเสี่ยง</span></a>
+    <a href="#glossary"><span class="tooltip">คำศัพท์เฉพาะ</span></a>
+    <a href="#footer-page"><span class="tooltip">คำเตือน</span></a>
+  </nav>
+
+  <main id="scroll-container">
+
+    <section class="page" id="hero">
+      <div class="content-wrapper">
+        <div class="fade-in">
+          <div class="mascot-wrapper">
+            <img src="mascot.png" alt="PUNN Mascot" class="mascot">
+          </div>
+          <h1 class="hero-title">The Ultimate<br>Investment Guidebook</h1>
+          <p class="section-subtitle">คู่มือลงทุนหุ้นต่างประเทศฉบับสมบูรณ์ ที่จะเปลี่ยนเรื่องซับซ้อนให้เป็นเรื่องง่าย
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="page" id="mascot-intro">
+      <div class="bg-glow"></div>
+      <div class="content-wrapper">
+        <div class="floating-icon"
+          style="position: absolute; top: 20%; right: 8%; z-index: 10; animation: floatInFromRight 1.6s ease-out;">
+          <img src="3d/atom-3d.png" alt="Atom"
+            style="width: 80px; height: 80px; filter: drop-shadow(0 8px 16px rgba(0,0,0,0.4)); transform: rotate(20deg);">
+        </div>
+        <div class="floating-icon"
+          style="position: absolute; bottom: 25%; left: 5%; z-index: 10; animation: floatInFromLeft 1.9s ease-out 0.4s both;">
+          <img src="3d/rocket-space-3d.png" alt="Rocket Space"
+            style="width: 70px; height: 70px; filter: drop-shadow(0 8px 16px rgba(0,0,0,0.4)); transform: rotate(-15deg);">
+        </div>
+        <div class="floating-icon"
+          style="position: absolute; top: 45%; left: 3%; z-index: 10; animation: floatInFromLeft 2.1s ease-out 0.8s both;">
+          <img src="3d/globe-3d.png" alt="Globe"
+            style="width: 65px; height: 65px; filter: drop-shadow(0 7px 14px rgba(0,0,0,0.4)); transform: rotate(25deg);">
+        </div>
+        <div class="mascot-container fade-in">
+          <img src="mascot1.png" alt="PUNN Mascot" class="mascot-large">
+        </div>
+        <div class="text-content fade-in">
+          <h2>ผมชื่อ 'ปั๋น' (PUNN)</h2>
+          <p>ผมจะเป็นเพื่อนและผู้นำทางของคุณในโลกการลงทุน เป้าหมายของผมคือการย่อยข้อมูลยากๆ ให้กลายเป็นเรื่องที่ <span
+              class="highlight">เข้าใจง่าย เห็นภาพชัด</span> และทำให้คุณมั่นใจในทุกการตัดสินใจ</p>
+          <p>ปรัชญาของเราคือ <span class="highlight">"ลงทุนอย่างมีความรู้ คือการลดความเสี่ยงที่ดีที่สุด"</span>
+            พร้อมแล้วก็เลื่อนไปหน้าถัดไปได้เลย!</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="page" id="what-is-stock">
+      <div class="content-wrapper">
+        <div class="floating-icon"
+          style="position: absolute; top: 20%; left: 15%; z-index: 10; animation: floatInFromLeft 2s ease-out 0.6s both;">
+          <img src="3d/calculator-3d.webp" alt="Calculator"
+            style="width: 100px; height: 100px; filter: drop-shadow(0 6px 12px rgba(0,0,0,0.3)); transform: rotate(-20deg);">
+        </div>
+        <div class="section-header fade-in">
+          <h2>📊 หุ้นคืออะไรกันแน่? 💰</h2>
+          <p>🎯 หุ้น (Stock) คือการมีส่วนร่วมเป็น "เจ้าของ" ในกิจการ หรือเป็นการ "เก็งกำไร" (Speculation)
+            จากความคาดหวังว่าราคาจะสูงขึ้น</p>
+        </div>
+        <div class="cards-grid stagger-children">
+          <div class="card">
+            <h4>💸 เอาชนะเงินเฟ้อ (Beat Inflation)</h4>
+            <p>การลงทุนคือการ "ใช้เงินทำงานแทนเรา" เพื่อสร้างผลตอบแทนที่สูงกว่าเงินเฟ้อ (Inflation)
+              ที่ทำให้เงินเรามีค่าน้อยลงทุกวัน</p>
+            <p><strong>ตัวอย่าง:</strong> เงินเฟ้อ 3% ต่อปี → ต้องลงทุนให้ได้ผลตอบแทน > 3%</p>
+          </div>
+          <div class="card">
+            <h4>📈 หลักการ "ซื้อถูก ขายแพง"</h4>
+            <p>หัวใจของการทำกำไรคือการซื้อหุ้นในราคาที่ต่ำ และขายออกไปในราคาที่สูงกว่าเดิม กำไรที่ได้เรียกว่า Capital
+              Gain</p>
+            <p><strong>ตัวอย่าง:</strong> ซื้อหุ้น 100 บาท → ขาย 120 บาท = กำไร 20 บาท</p>
+          </div>
+          <div class="card">
+            <h4>⚖️ อุปสงค์ vs อุปทาน (Demand vs Supply)</h4>
+            <p>ราคาหุ้นจะขึ้นลงตามกลไกตลาด ถ้ามีคนอยากซื้อมากกว่าคนอยากขาย (Demand > Supply) ราคาก็จะสูงขึ้น
+              และในทางกลับกัน</p>
+            <p><strong>ปัจจัย:</strong> ข่าวดี → ราคาขึ้น, ข่าวร้าย → ราคาลง</p>
+          </div>
+          <div class="card">
+            <h4>🏢 การเป็นเจ้าของกิจการ</h4>
+            <p>เมื่อซื้อหุ้น คุณจะกลายเป็นเจ้าของส่วนหนึ่งของบริษัท
+              มีสิทธิ์ได้รับปันผลและมีสิทธิ์ออกเสียงในที่ประชุมผู้ถือหุ้น</p>
+            <p><strong>สิทธิ์:</strong> ได้รับปันผล, ออกเสียง, รับรายงานการเงิน</p>
+          </div>
+          <div class="card">
+            <h4>📊 ประเภทของหุ้น</h4>
+            <p><strong>หุ้นสามัญ (Common Stock):</strong> มีสิทธิ์ออกเสียงและรับปันผล</p>
+            <p><strong>หุ้นบุริมสิทธิ์ (Preferred Stock):</strong> ได้รับปันผลก่อน แต่ไม่มีสิทธิ์ออกเสียง</p>
+          </div>
+          <div class="card">
+            <h4>🎯 เป้าหมายการลงทุน</h4>
+            <p><strong>ระยะสั้น:</strong> เก็งกำไรจากความผันผวนของราคา</p>
+            <p><strong>ระยะยาว:</strong> ลงทุนในบริษัทที่ดีและถือยาวเพื่อรับปันผลและกำไรจากการเติบโต</p>
+          </div>
+        </div>
+        <div class="highlight-box fade-in">
+          <h4>💡 สิ่งสำคัญที่ต้องรู้ก่อนลงทุน</h4>
+          <p><strong>1. ความเสี่ยง:</strong> การลงทุนมีความเสี่ยง ราคาหุ้นอาจขึ้นหรือลงได้</p>
+          <p><strong>2. ระยะเวลา:</strong> การลงทุนระยะยาวมักให้ผลตอบแทนที่ดีกว่าการลงทุนระยะสั้น</p>
+          <p><strong>3. ความรู้:</strong> ควรศึกษาข้อมูลบริษัทและตลาดก่อนลงทุน</p>
+          <p><strong>4. การกระจายความเสี่ยง:</strong> อย่าใส่เงินทั้งหมดในหุ้นตัวเดียว</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="page" id="money-intro">
+      <div class="bg-glow"></div>
+      <div class="content-wrapper">
+        <div class="floating-icon"
+          style="position: absolute; top: 48%; left: 25%; z-index: 10; animation: floatInFromLeft 2s ease-out 0.6s both;">
+          <img src="3d/ice-3d.png" alt="Calculator"
+            style="width: 100px; height: 100px; filter: drop-shadow(0 6px 12px rgba(0,0,0,0.3)); transform: rotate(-20deg);">
+        </div>
+        <div class="section-header fade-in">
+          <h2>🧊 รู้จัก "เงินเย็น" กันไหม? 💎</h2>
+          <p>❄️ เงินเย็น คือเงินที่คุณพร้อมจะ "แช่แข็ง" ไว้ได้นานๆ โดยไม่ต้องใช้ในชีวิตประจำวัน 🛡️</p>
+        </div>
+        <div class="cards-grid stagger-children">
+          <div class="card">
+            <span class="card-icon">❄️</span>
+            <h4>เงินเย็น vs เงินร้อน</h4>
+            <p><strong>เงินร้อน:</strong> เงินที่ต้องใช้ในระยะสั้น เช่น ค่าใช้จ่ายประจำวัน ค่าผ่อนบ้าน ค่าเล่าเรียนบุตร
+              เงินฉุกเฉิน</p>
+            <p><strong>เงินเย็น:</strong> เงินที่สามารถ "แช่แข็ง" ไว้ได้นานๆ โดยไม่กระทบชีวิตประจำวัน
+              เหมาะสำหรับการลงทุนระยะยาว</p>
+          </div>
+          <div class="card">
+            <span class="card-icon">🛡️</span>
+            <h4>กฎ 6 เดือน</h4>
+            <p>ก่อนลงทุน ควรมี "เงินฉุกเฉิน" พอใช้จ่าย 6 เดือน เก็บไว้ในบัญชีออมทรัพย์หรือ Fixed Deposit ก่อน</p>
+            <p><strong>เหตุผล:</strong> เพื่อป้องกันไม่ให้ต้องขายหุ้นขาดทุนเมื่อเกิดเหตุการณ์ไม่คาดคิด เช่น ตกงาน ป่วย
+              หรือมีค่าใช้จ่ายฉุกเฉิน</p>
+          </div>
+          <div class="card">
+            <span class="card-icon">🧠</span>
+            <h4>จิตวิทยาเงินเย็น</h4>
+            <p>เมื่อใช้เงินเย็นลงทุน คุณจะไม่ตื่นตระหนกเมื่อราคาหุ้นลง เพราะรู้ว่าไม่ต้องขายด่วน
+              สามารถรอให้ราคากลับมาได้</p>
+            <p><strong>ผลลัพธ์:</strong> การตัดสินใจลงทุนที่รอบคอบ มีสติ และไม่ถูกอารมณ์ครอบงำ</p>
+          </div>
+        </div>
+      </div>
+      <div class="highlight-box">
+        <h4>💡 สูตรเงินเย็นสำหรับคนเริ่มต้น</h4>
+        <p><strong>เงินเดือน 30,000 บาท</strong> → เก็บเงินฉุกเฉิน 180,000 บาท ก่อน →
+          จากนั้นค่อยเอาส่วนเกินมาลงทุนเป็น "เงินเย็น"</p>
+        <p><strong>กฎ 50/30/20:</strong> 50% ค่าใช้จ่าย, 30% ความบันเทิง, 20% ออม+ลงทุน</p>
+
+        <div style="background: rgba(78, 205, 196, 0.1); padding: 20px; border-radius: 10px; margin-top: 15px;">
+          <h5 style="color: var(--dark); margin-bottom: 10px;">🎯 เคล็ดลับเพิ่มเติม</h5>
+          <ul style="margin: 0; padding-left: 20px;">
+            <li><strong>เริ่มต้นเล็กๆ:</strong> แม้จะเหลือเงินแค่ 1,000 บาทต่อเดือน ก็เริ่มลงทุนได้</li>
+            <li><strong>ใช้ระบบอัตโนมัติ:</strong> ให้ธนาคารหักเงินออมก่อนทุกเดือน</li>
+            <li><strong>เพิ่มขึ้นทุกปี:</strong> เมื่อเงินเดือนขึ้น ให้เพิ่มเงินลงทุนด้วย</li>
+            <li><strong>Compound Effect:</strong> เงิน 1,000 บาทต่อเดือน จะกลายเป็น 1.2 ล้านบาทใน 20 ปี (ผลตอบแทน 10%)
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="story-section"
+        style="background: rgba(78, 205, 196, 0.1); padding: 25px; border-radius: 15px; margin-top: 30px; text-align: left;">
+        <h4 style="color: var(--dark); margin-bottom: 15px;">📚 บทเรียนสำคัญ: เงินเย็นเปลี่ยนชีวิต</h4>
+        <p style="color: #555; line-height: 1.6; margin-bottom: 15px;">
+          การแยกเงินร้อนและเงินเย็นเป็นก้าวแรกที่สำคัญที่สุดในการลงทุน เมื่อคุณมีเงินเย็นแล้ว
+          การลงทุนจะไม่ใช่เรื่องน่ากลัวอีกต่อไป
+        </p>
+        <p style="color: #555; line-height: 1.6;">
+          "เงินเย็นคืออาวุธลับที่ทำให้คุณลงทุนได้อย่างสงบ ไม่ต้องกังวลเรื่องเงินใช้ประจำวัน
+          และสามารถรอให้การลงทุนเติบโตได้อย่างเต็มที่"
+        </p>
+      </div>
+      </div>
+    </section>
+
+    <section class="page" id="apps">
+      <div class="content-wrapper">
+        <div class="floating-icon"
+          style="position: absolute; bottom: 10%; left: 47%; z-index: 10; animation: floatInFromLeft 1.8s ease-out 0.5s both;">
+          <img src="3d/broker-3d.png" alt="Globe"
+            style="width: 120px; height: 120px; filter: drop-shadow(0 8px 16px rgba(0,0,0,0.4)); transform: rotate(-20deg);">
+        </div>
+
+        <div class="section-header fade-in">
+          <h2>📱 แอปเทรดหุ้นต่างประเทศที่แนะนำ 🚀</h2>
+          <p>⚡ การเลือกเครื่องมือที่เหมาะสม คือก้าวแรกที่สำคัญที่สุด 💡</p>
+        </div>
+        <div class="apps-grid stagger-children">
+          <div class="card app-card">
+            <div class="logo-placeholder">
+              <img src="dime.jpg" alt="Dime Logo"
+                style="width: 60px; height: 60px; object-fit: contain; border-radius: 10px;">
+            </div>
+            <h3>Dime</h3>
+            <p><strong>เหมาะสำหรับ:</strong> นักลงทุนมือใหม่ที่ต้องการความง่ายและสะดวก</p>
+            <div class="pros-cons">
+              <ul class="pros">
+                <li>เปิดบัญชีง่าย ไม่ซับซ้อน</li>
+                <li>Interface ใช้งานสะดวก สบายตา</li>
+                <li>ซื้อขายเป็นเงินบาทได้โดยตรง</li>
+                <li>ค่าธรรมเนียมต่ำ เหมาะสำหรับการลงทุนระยะยาว</li>
+                <li>มีระบบแจ้งเตือนราคาและข่าวสาร</li>
+              </ul>
+              <ul class="cons">
+                <li>เครื่องมือวิเคราะห์กราฟไม่ละเอียด</li>
+                <li>ไม่มีฟีเจอร์สำหรับเทรดเดอร์ขั้นสูง</li>
+                <li>ข้อมูลการวิเคราะห์มีจำกัด</li>
+                <li>ไม่รองรับการเทรดแบบ Day Trading</li>
+              </ul>
+            </div>
+          </div>
+          <div class="card app-card">
+            <div class="logo-placeholder">
+              <img src="webull.png" alt="Webull Logo"
+                style="width: 60px; height: 60px; object-fit: contain; border-radius: 10px;">
+            </div>
+            <h3>Webull</h3>
+            <p><strong>เหมาะสำหรับ:</strong> นักเทรดที่ต้องการเครื่องมือวิเคราะห์ขั้นสูง</p>
+            <div class="pros-cons">
+              <ul class="pros">
+                <li>เครื่องมือวิเคราะห์กราฟขั้นสูง</li>
+                <li>ข้อมูล Real-time และรวดเร็ว</li>
+                <li>มี Community ของนักเทรด</li>
+                <li>รองรับการเทรดแบบ Day Trading</li>
+                <li>มี Paper Trading สำหรับฝึกฝน</li>
+                <li>ข้อมูล Fundamental Analysis ครบถ้วน</li>
+              </ul>
+              <ul class="cons">
+                <li>หน้าตาอาจซับซ้อนสำหรับมือใหม่</li>
+                <li>ต้องแลกเงินเป็น USD ก่อนเทรด</li>
+                <li>ค่าธรรมเนียมสูงกว่า Dime</li>
+                <li>ต้องมีประสบการณ์ในการอ่านกราฟ</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="page" id="bidask">
+      <div class="content-wrapper">
+        <div class="floating-icon"
+          style="position: absolute; top: 15%; right: 8%; z-index: 10; animation: floatInFromRight 1.5s ease-out;">
+          <img src="3d/chart-line-3d.webp" alt="Chart Line"
+            style="width: 80px; height: 80px; filter: drop-shadow(0 8px 16px rgba(0,0,0,0.4)); transform: rotate(15deg);">
+        </div>
+        <div class="floating-icon"
+          style="position: absolute; bottom: 20%; left: 5%; z-index: 10; animation: floatInFromLeft 1.8s ease-out 0.3s both;">
+          <img src="3d/money-bills-3d.png" alt="Money Bills"
+            style="width: 70px; height: 70px; filter: drop-shadow(0 8px 16px rgba(0,0,0,0.4)); transform: rotate(-10deg);">
+        </div>
+        <div class="floating-icon"
+          style="position: absolute; top: 35%; left: 3%; z-index: 10; animation: floatInFromLeft 2s ease-out 0.6s both;">
+          <img src="3d/calculator-3d.webp" alt="Calculator"
+            style="width: 60px; height: 60px; filter: drop-shadow(0 6px 12px rgba(0,0,0,0.3)); transform: rotate(-20deg);">
+        </div>
+        <div class="floating-icon"
+          style="position: absolute; bottom: 15%; right: 12%; z-index: 10; animation: floatInFromRight 1.7s ease-out 0.9s both;">
+          <img src="3d/rocket-3d.webp" alt="Rocket"
+            style="width: 65px; height: 65px; filter: drop-shadow(0 7px 14px rgba(0,0,0,0.4)); transform: rotate(25deg);">
+        </div>
+        <div class="content-wrapper">
+          <div class="section-header">
+            <h2>เห็นภาพกลไกตลาด: Bid-Ask Spread</h2>
+            <p>ดูการเปลี่ยนแปลงของราคาหุ้นแบบ Real-time เมื่อมีแรงซื้อและแรงขาย</p>
+          </div>
+          <div class="bidask-container">
+            <div class="order-side bid-side">
+              <h3>ฝั่งรอซื้อ (BID)</h3>
+              <table class="order-table" id="bid-table"></table>
+            </div>
+            <div class="order-side ask-side">
+              <h3>ฝั่งรอขาย (ASK/OFFER)</h3>
+              <table class="order-table" id="ask-table"></table>
+            </div>
+          </div>
+          <div id="last-price-display">
+            <div class="price-label">ราคาล่าสุด (Last Price)</div>
+            <div id="last-price" class="price-value">18.65</div>
+            <div class="price-change" id="price-change">+0.05 (+0.27%)</div>
+          </div>
+          <div class="market-status">
+            <div class="status-indicator active"></div>
+            <span>ตลาดเปิดทำการ - อัพเดทแบบ Real-time</span>
+          </div>
+          <div class="bidask-controls">
+            <button class="bidask-btn buy-btn" id="manual-buy-btn">🚀 ซื้อแรง</button>
+            <button class="bidask-btn sell-btn" id="manual-sell-btn">📉 ขายแรง</button>
+          </div>
+        </div>
+    </section>
+
+    <section class="page" id="investor-types">
+      <div class="content-wrapper">
+        <div class="floating-icon"
+          style="position: absolute; top: 18%; left: 8%; z-index: 10; animation: floatInFromRight 1.8s ease-out 0.4s both;">
+          <img src="3d/runner-3d.webp" alt="Tree"
+            style="width: 120px; height: 120px; filter: drop-shadow(0 8px 16px rgba(0,0,0,0.4)); transform: rotate(15deg);">
+        </div>
+        <div class="floating-icon"
+          style="position: absolute; bottom: 18%; right: 8%; z-index: 10; animation: floatInFromRight 1.8s ease-out 0.4s both;">
+          <img src="3d/tree-3d.webp" alt="Tree"
+            style="width: 100px; height: 100px; filter: drop-shadow(0 8px 16px rgba(0,0,0,0.4)); transform: rotate(15deg);">
+        </div>
+        <div class="section-header fade-in">
+          <h2>🎯 คุณเป็นนักลงทุนสไตล์ไหน? 🧠</h2>
+          <p>⭐ การรู้จักสไตล์ของตัวเองจะช่วยให้คุณเลือกกลยุทธ์และหุ้นที่เหมาะสมได้ 💪</p>
+        </div>
+        <div class="cards-grid stagger-children" style="grid-template-columns: repeat(4, 1fr);">
+          <div class="card">
+            <span class="card-icon">🏃</span>
+            <h4>ระยะสั้น (Trader)</h4>
+            <p>ถือเป็นวัน/สัปดาห์ เน้นทำกำไรจากความผันผวน</p>
+            <p><strong>ลักษณะ:</strong> ต้องติดตามตลาดทุกวัน ใช้ Technical Analysis</p>
+          </div>
+          <div class="card">
+            <span class="card-icon">🧘</span>
+            <h4>ระยะกลาง (Momentum)</h4>
+            <p>ถือเป็นเดือน/ไตรมาส ลงทุนตามแนวโน้ม (Trend)</p>
+            <p><strong>ลักษณะ:</strong> ลงทุนตามข่าวและแนวโน้มของตลาด</p>
+          </div>
+          <div class="card">
+            <span class="card-icon">🌳</span>
+            <h4>ระยะยาว (Long-term)</h4>
+            <p>ถือเป็นปีๆ เติบโตไปพร้อมกิจการ</p>
+            <p><strong>ลักษณะ:</strong> ลงทุนในบริษัทที่ดีและถือยาว</p>
+          </div>
+          <div class="card">
+            <span class="card-icon">💰</span>
+            <h4>เน้นปันผล (Dividend)</h4>
+            <p>ลงทุนเพื่อสร้างกระแสเงินสด (Cash Flow)</p>
+            <p><strong>ลักษณะ:</strong> เน้นหุ้นที่จ่ายปันผลสม่ำเสมอ</p>
+          </div>
+        </div>
+        <div class="highlight-box fade-in">
+          <h4>⭐ คำแนะนำสำหรับนักลงทุนอายุน้อย</h4>
+          <p>เนื่องจากมีระยะเวลาลงทุนอีกยาวนาน การรับความเสี่ยงได้สูงกว่า การเน้นลงทุนใน <strong>หุ้นเติบโต (Growth
+              Stocks)</strong> จึงเป็นกลยุทธ์ที่น่าสนใจ</p>
+
+          <div style="background: rgba(255, 107, 53, 0.1); padding: 20px; border-radius: 10px; margin-top: 15px;">
+            <h5 style="color: var(--dark); margin-bottom: 10px;">🚀 กลยุทธ์สำหรับคนอายุน้อย</h5>
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px;">
+              <div>
+                <h6 style="color: var(--primary); margin-bottom: 8px;">📈 หุ้นเติบโต (80%)</h6>
+                <ul style="margin: 0; padding-left: 15px; font-size: 0.9rem;">
+                  <li>Tesla, NVIDIA, Apple</li>
+                  <li>บริษัทเทคโนโลยี</li>
+                  <li>บริษัทพลังงานสะอาด</li>
+                </ul>
+              </div>
+              <div>
+                <h6 style="color: var(--accent); margin-bottom: 8px;">💰 หุ้นปันผล (20%)</h6>
+                <ul style="margin: 0; padding-left: 15px; font-size: 0.9rem;">
+                  <li>Johnson & Johnson</li>
+                  <li>Procter & Gamble</li>
+                  <li>บริษัทสาธารณูปโภค</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="page" id="international-trading">
+      <div class="content-wrapper">
+        <div class="floating-icon"
+          style="position: absolute; top: 10%; right: 8%; z-index: 10; animation: floatInFromRight 1.6s ease-out;">
+          <img src="3d/globe-3d.png" alt="Globe"
+            style="width: 80px; height: 80px; filter: drop-shadow(0 8px 16px rgba(0,0,0,0.4)); transform: rotate(20deg);">
+        </div>
+        <div class="floating-icon"
+          style="position: absolute; bottom: 25%; left: 5%; z-index: 10; animation: floatInFromLeft 1.9s ease-out 0.4s both;">
+          <img src="3d/bank-3d.webp" alt="Bank"
+            style="width: 70px; height: 70px; filter: drop-shadow(0 8px 16px rgba(0,0,0,0.4)); transform: rotate(-15deg);">
+        </div>
+        <div class="floating-icon"
+          style="position: absolute; top: 45%; left: 3%; z-index: 10; animation: floatInFromLeft 2.1s ease-out 0.8s both;">
+          <img src="3d/rocket-3d.webp" alt="Rocket"
+            style="width: 65px; height: 65px; filter: drop-shadow(0 7px 14px rgba(0,0,0,0.4)); transform: rotate(25deg);">
+        </div>
+        <div class="floating-icon"
+          style="position: absolute; bottom: 10%; right: 12%; z-index: 10; animation: floatInFromRight 1.8s ease-out 1.2s both;">
+          <img src="3d/chart-bar-3d.webp" alt="Chart Bar"
+            style="width: 60px; height: 60px; filter: drop-shadow(0 6px 12px rgba(0,0,0,0.3)); transform: rotate(-20deg);">
+        </div>
+        <div class="content-wrapper">
+          <div class="section-header fade-in">
+            <h2>การเทรด "หุ้นต่างประเทศ" (International Stocks)</h2>
+            <p>เปิดประตูสู่การเป็นเจ้าของบริษัทระดับโลกผ่านโบรกเกอร์ในไทย</p>
+          </div>
+          <div class="cards-grid stagger-children">
+            <div class="card">
+              <span class="card-icon">🌍</span>
+              <h4>ตลาดใหญ่ระดับโลก</h4>
+              <p>คุณจะได้เข้าถึงตลาดหุ้นต่างประเทศที่ใหญ่และมีสภาพคล่องสูงที่สุดในโลก เช่น NYSE, NASDAQ</p>
+            </div>
+            <div class="card">
+              <span class="card-icon">💱</span>
+              <h4>ต้องแลกเปลี่ยนสกุลเงิน</h4>
+              <p>การซื้อขายหุ้นต่างประเทศต้องใช้เงินสกุลนั้นๆ เช่น หุ้นสหรัฐฯ ต้องใช้เงินดอลลาร์ (USD)
+                ซึ่งต้องมีการแลกเงินบาท (THB) เป็น USD ก่อนลงทุน</p>
+            </div>
+            <div class="card">
+              <span class="card-icon">🏢</span>
+              <h4>โบรกเกอร์คือตัวกลาง</h4>
+              <p>Dime และ Webull ทำหน้าที่เป็นตัวกลาง
+                ช่วยอำนวยความสะดวกในทุกขั้นตอนในการส่งคำสั่งซื้อขายไปยังตลาดหุ้นต่างประเทศ</p>
+            </div>
+          </div>
+        </div>
+    </section>
+
+    <section class="page" id="tax-guide">
+      <div class="content-wrapper">
+        <div class="floating-icon"
+          style="position: absolute; top: 20%; right: 8%; z-index: 10; animation: floatInFromRight 1.8s ease-out;">
+          <img src="3d/clipboard-3d.png" alt="Clipboard"
+            style="width: 80px; height: 80px; filter: drop-shadow(0 8px 16px rgba(0,0,0,0.4)); transform: rotate(15deg);">
+        </div>
+        <div class="floating-icon"
+          style="position: absolute; bottom: 20%; left: 5%; z-index: 10; animation: floatInFromLeft 2s ease-out 0.4s both;">
+          <img src="3d/money-bills-3d.png" alt="Money Bills"
+            style="width: 70px; height: 70px; filter: drop-shadow(0 8px 16px rgba(0,0,0,0.4)); transform: rotate(-10deg);">
+        </div>
+        <div class="floating-icon"
+          style="position: absolute; top: 45%; left: 3%; z-index: 10; animation: floatInFromLeft 1.9s ease-out 0.8s both;">
+          <img src="3d/calculator-3d.webp" alt="Calculator"
+            style="width: 65px; height: 65px; filter: drop-shadow(0 7px 14px rgba(0,0,0,0.4)); transform: rotate(-20deg);">
+        </div>
+        <div class="floating-icon"
+          style="position: absolute; bottom: 8%; right: 12%; z-index: 10; animation: floatInFromRight 2.2s ease-out 1.2s both;">
+          <img src="3d/bank-3d.webp" alt="Bank"
+            style="width: 60px; height: 60px; filter: drop-shadow(0 6px 12px rgba(0,0,0,0.3)); transform: rotate(30deg);">
+        </div>
+        <div class="content-wrapper">
+          <div class="section-header fade-in">
+            <h2>คู่มือภาษีหุ้นต่างประเทศฉบับสมบูรณ์</h2>
+            <p>กำไรจากการลงทุนหุ้นต่างประเทศถือเป็นเงินได้ที่ต้องนำมาคำนวณภาษีอย่างถูกต้อง</p>
+          </div>
+          <div class="cards-grid stagger-children" style="grid-template-columns: 1fr 1fr;">
+            <div class="card">
+              <h4>เมื่อมีกำไร (Profit)</h4>
+              <p>กำไรที่เกิดขึ้นจากการขายหุ้นต่างประเทศ จะถูกนับเป็น "เงินได้จากต่างประเทศ"
+                หากนำเงินนั้นกลับเข้าประเทศไทย
+                จะต้องนำกำไรสุทธิไปรวมคำนวณภาษี</p>
+            </div>
+            <div class="card">
+              <h4>เมื่อขาดทุน (Loss)</h4>
+              <p>ผลขาดทุนจากการลงทุนในหุ้น ไม่สามารถนำไปหักลดหย่อนภาษี หรือหักลบกับกำไรจากส่วนอื่นได้</p>
+            </div>
+            <div class="card">
+              <h4>ถอนกำไรก่อนทุนได้ไหม?</h4>
+              <p>ไม่ได้ กรมสรรพากรใช้หลักการ "First-In, First-Out" (FIFO) คือเงินที่โอนกลับเข้ามาจะถูกนับว่าเป็น
+                "เงินต้น"
+                ก่อนเสมอ ส่วนที่เกินจากนั้นจึงจะถูกนับเป็น "กำไร"</p>
+            </div>
+            <div class="card">
+              <h4>ทางเลือก: Thai DR</h4>
+              <p>หากไม่อยากยุ่งยากเรื่องภาษีหุ้นต่างประเทศ การลงทุนใน DR (Depositary Receipt) ที่จดทะเบียนในตลาดหุ้นไทย
+                เป็นอีกทางเลือกที่น่าสนใจ</p>
+            </div>
+          </div>
+        </div>
+    </section>
+
+    <section class="page" id="stock-selection">
+      <div class="content-wrapper">
+        <div class="floating-icon"
+          style="position: absolute; bottom: 20%; left: 10%; z-index: 10; animation: floatInFromRight 2.1s ease-out 1s both;">
+          <img src="3d/chart-up-3d.png" alt="Diamond"
+            style="width: 60px; height: 60px; filter: drop-shadow(0 8px 16px rgba(0,0,0,0.4)); transform: rotate(20deg);">
+        </div>
+        <div class="floating-icon"
+          style="position: absolute; top: 50%; right: 10%; z-index: 10; animation: floatInFromRight 2.1s ease-out 1s both;">
+          <img src="3d/diamond-3d.webp" alt="Diamond"
+            style="width: 60px; height: 60px; filter: drop-shadow(0 8px 16px rgba(0,0,0,0.4)); transform: rotate(20deg);">
+        </div>
+        <div class="section-header fade-in">
+          <h2>📈 แนวทางการเลือกหุ้น: The Magnificent 7 Style 🌟</h2>
+          <p>💎 กลุ่มหุ้นเทคโนโลยีชั้นนำของโลกเป็นตัวอย่างที่ดีในการศึกษาและประเมินบริษัท 🚀</p>
+        </div>
+        <div class="cards-grid stagger-children" style="grid-template-columns: 1fr 1fr 1fr; margin-bottom:20px;">
+          <div class="card">
+            <h4>📊 การเติบโตของกำไร 📈</h4>
+            <p>บริษัทที่ดีควรมีกำไรเติบโตอย่างสม่ำเสมอ</p>
+            <p><strong>วิธีดู:</strong> ดู EPS Growth Rate, Revenue Growth</p>
+          </div>
+          <div class="card">
+            <h4>💰 การประเมินมูลค่า (Valuation) 🧮</h4>
+            <p>ใช้ P/E Ratio เพื่อดูว่าราคาหุ้นถูกหรือแพง</p>
+            <p><strong>วิธีคำนวณ:</strong> ราคาหุ้น ÷ กำไรต่อหุ้น = P/E Ratio</p>
+          </div>
+          <div class="card">
+            <h4>⚠️ ความเสี่ยงฟองสบู่ (Bubble Risk) 🫧</h4>
+            <p>ระวังหุ้นที่ราคาขึ้นไปสูงมากโดยไม่มีพื้นฐานรองรับ</p>
+            <p><strong>สัญญาณเตือน:</strong> P/E สูงมาก, ข่าวเกินจริง</p>
+          </div>
+        </div>
+        <div class="stock-grid stagger-children">
+          <div class="stock-placeholder">
+            <div class="logo"><img src="https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg"
+                alt="Apple Logo"></div>
+            <h4>Apple (AAPL)</h4>
+            <p>📱 iPhone, iPad, Mac</p>
+            <p><strong>จุดเด่น:</strong> Ecosystem แข็งแกร่ง</p>
+          </div>
+          <div class="stock-placeholder">
+            <div class="logo"><img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Microsoft_logo.svg"
+                alt="Microsoft Logo"></div>
+            <h4>Microsoft (MSFT)</h4>
+            <p>💻 Office, Azure, Windows</p>
+            <p><strong>จุดเด่น:</strong> Enterprise Software</p>
+          </div>
+          <div class="stock-placeholder">
+            <div class="logo"><img src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Google_2015_logo.svg"
+                alt="Google Logo"></div>
+            <h4>Google (GOOGL)</h4>
+            <p>🔍 Search, YouTube, AI</p>
+            <p><strong>จุดเด่น:</strong> Cloud Computing</p>
+          </div>
+          <div class="stock-placeholder">
+            <div class="logo"><img src="https://upload.wikimedia.org/wikipedia/commons/a/a9/Amazon_logo.svg"
+                alt="Amazon Logo"></div>
+            <h4>Amazon (AMZN)</h4>
+            <p>🛒 E-commerce, AWS</p>
+            <p><strong>จุดเด่น:</strong> Cloud Services</p>
+          </div>
+          <div class="stock-placeholder">
+            <div class="logo"><img src="https://upload.wikimedia.org/wikipedia/commons/a/a4/NVIDIA_logo.svg"
+                alt="NVIDIA Logo"></div>
+            <h4>NVIDIA (NVDA)</h4>
+            <p>🎮 GPU, AI, Gaming</p>
+            <p><strong>จุดเด่น:</strong> AI Revolution</p>
+          </div>
+          <div class="stock-placeholder">
+            <div class="logo"><img
+                src="https://upload.wikimedia.org/wikipedia/commons/7/7b/Meta_Platforms_Inc._logo.svg" alt="Meta Logo">
+            </div>
+            <h4>Meta (META)</h4>
+            <p>📘 Facebook, Instagram, VR</p>
+            <p><strong>จุดเด่น:</strong> Metaverse</p>
+          </div>
+          <div class="stock-placeholder">
+            <div class="logo"><img src="https://upload.wikimedia.org/wikipedia/commons/e/e8/Tesla_logo.png"
+                alt="Tesla Logo"></div>
+            <h4>Tesla (TSLA)</h4>
+            <p>🚗 EV, Energy, AI</p>
+            <p><strong>จุดเด่น:</strong> Autonomous Driving</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="page" id="etf-dividend">
+      <div class="content-wrapper">
+        <div class="floating-icon"
+          style="position: absolute; top: 35%; right: 15%; z-index: 10; animation: floatInFromRight 2s ease-out 0.8s both;">
+          <img src="3d/money-bills-3d.png" alt="Money Bills"
+            style="width: 200px; height: 200px; filter: drop-shadow(0 7px 14px rgba(0,0,0,0.3)); transform: rotate(15deg);">
+        </div>
+        <div class="section-header fade-in">
+          <h2>📊 ETF และหุ้นปันผล 💰</h2>
+          <p>🏦 ทางเลือกการลงทุนที่เน้นความมั่นคงและกระแสเงินสด</p>
+        </div>
+
+        <div class="cards-grid stagger-children" style="grid-template-columns: 1fr 1fr; margin-bottom: 30px;">
+          <div class="card">
+            <h4>📊 ETF (Exchange Traded Fund)</h4>
+            <p><strong>QQQM:</strong> Nasdaq 100 ETF - ติดตามหุ้นเทคโนโลยีชั้นนำ</p>
+            <p><strong>JPEG:</strong> AI & Big Data ETF - ลงทุนในเทคโนโลยี AI</p>
+            <p><strong>จุดเด่น:</strong> กระจายความเสี่ยง, ค่าธรรมเนียมต่ำ, ซื้อขายง่าย</p>
+          </div>
+          <div class="card">
+            <h4>💰 หุ้นปันผล (Dividend Stocks)</h4>
+            <p><strong>MSTY:</strong> Mastercard - บริการชำระเงินดิจิทัล</p>
+            <p><strong>จุดเด่น:</strong> จ่ายปันผลสม่ำเสมอ, มีเสถียรภาพ</p>
+            <p><strong>เหมาะกับ:</strong> นักลงทุนที่ต้องการรายได้ประจำ</p>
+          </div>
+        </div>
+
+        <div class="highlight-box fade-in">
+          <h4>💡 ข้อดีของ ETF และหุ้นปันผล</h4>
+          <p><strong>ETF:</strong> ลงทุนในหลายหุ้นพร้อมกัน, ลดความเสี่ยง, เหมาะกับมือใหม่</p>
+          <p><strong>หุ้นปันผล:</strong> ได้รับกระแสเงินสดสม่ำเสมอ, เหมาะกับการสร้างรายได้ประจำ</p>
+          <p><strong>คำแนะนำ:</strong> เริ่มต้นด้วย ETF ก่อน แล้วค่อยเพิ่มหุ้นปันผลเมื่อมีประสบการณ์</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="page" id="growth-stocks">
+      <div class="content-wrapper">
+        <div class="floating-icon"
+          style="position: absolute; top: 12%; left: 5%; z-index: 10; animation: floatInFromRight 1.6s ease-out 1.5s both;">
+          <img src="3d/rocket-space-3d.png" alt="Calculator"
+            style="width: 300px; height: 300px; filter: drop-shadow(0 6px 12px rgba(0,0,0,0.3)); transform: rotate(25deg);">
+        </div>
+        <div class="floating-icon"
+          style="position: absolute; bottom: 2%; right: 9%; z-index: 10; animation: floatInFromRight 1.6s ease-out 1.5s both;">
+          <img src="3d/rocket-3d.webp" alt="Calculator"
+            style="width: 300px; height: 300px; filter: drop-shadow(0 6px 12px rgba(0,0,0,0.3)); transform: rotate(25deg);">
+        </div>
+        <div class="section-header fade-in">
+          <h2>🚀 หุ้นใหม่เติบโตแรง ⭐</h2>
+          <p>💡 กลุ่มหุ้นเทคโนโลยีและนวัตกรรมที่กำลังเติบโตอย่างรวดเร็ว</p>
+        </div>
+
+        <div class="cards-grid stagger-children" style="grid-template-columns: 1fr 1fr; margin-bottom: 30px;">
+          <div class="card">
+            <h4>🚀 RKLB - Rocket Lab</h4>
+            <p><strong>ธุรกิจ:</strong> บริการปล่อยจรวดขนาดเล็ก (Small Satellite Launch)</p>
+            <p><strong>จุดเด่น:</strong> ตลาดดาวเทียมขนาดเล็กกำลังเติบโต, มีเทคโนโลยีเฉพาะ</p>
+            <p><strong>ความเสี่ยง:</strong> สูง - ยังเป็นบริษัทใหม่</p>
+          </div>
+          <div class="card">
+            <h4>🧠 IONQ - IonQ</h4>
+            <p><strong>ธุรกิจ:</strong> ควอนตัมคอมพิวเตอร์ (Quantum Computing)</p>
+            <p><strong>จุดเด่น:</strong> เทคโนโลยีควอนตัมเป็นอนาคต, มีศักยภาพสูง</p>
+            <p><strong>ความเสี่ยง:</strong> สูงมาก - เทคโนโลยียังใหม่</p>
+          </div>
+          <div class="card">
+            <h4>⚡ OKLO - Oklo</h4>
+            <p><strong>ธุรกิจ:</strong> พลังงานนิวเคลียร์ขนาดเล็ก (Small Nuclear Reactors)</p>
+            <p><strong>จุดเด่น:</strong> พลังงานสะอาด, มีความต้องการสูง</p>
+            <p><strong>ความเสี่ยง:</strong> สูง - ต้องผ่านการอนุมัติ</p>
+          </div>
+          <div class="card">
+            <h4>🛰️ ASTS - AST SpaceMobile</h4>
+            <p><strong>ธุรกิจ:</strong> ดาวเทียมให้บริการอินเทอร์เน็ต (Satellite Internet)</p>
+            <p><strong>จุดเด่น:</strong> ตลาดอินเทอร์เน็ตทั่วโลก, เทคโนโลยีใหม่</p>
+            <p><strong>ความเสี่ยง:</strong> สูง - ต้องลงทุนมาก</p>
+          </div>
+          <div class="card">
+            <h4>🔋 EOSE - Eos Energy</h4>
+            <p><strong>ธุรกิจ:</strong> ระบบเก็บพลังงาน (Energy Storage Systems)</p>
+            <p><strong>จุดเด่น:</strong> ตลาดพลังงานสะอาดเติบโต, มีความต้องการสูง</p>
+            <p><strong>ความเสี่ยง:</strong> สูง - ยังขาดทุน</p>
+          </div>
+          <div class="card">
+            <h4>⚠️ คำเตือน</h4>
+            <p><strong>หุ้นเหล่านี้มีความเสี่ยงสูงมาก!</strong></p>
+            <p>เหมาะกับนักลงทุนที่รับความเสี่ยงได้สูงและมีประสบการณ์</p>
+            <p><strong>คำแนะนำ:</strong> ลงทุนเพียงเล็กน้อย (ไม่เกิน 5% ของพอร์ต)</p>
+          </div>
+        </div>
+
+        <div class="highlight-box fade-in">
+          <h4>💡 กลยุทธ์การลงทุนหุ้นเติบโต</h4>
+          <p><strong>1. กระจายความเสี่ยง:</strong> อย่าใส่เงินทั้งหมดในหุ้นตัวเดียว</p>
+          <p><strong>2. ศึกษาข้อมูล:</strong> ดูรายงานการเงินและแผนธุรกิจ</p>
+          <p><strong>3. ตั้ง Stop Loss:</strong> กำหนดจุดขาดทุนที่ยอมรับได้</p>
+          <p><strong>4. ลงทุนระยะยาว:</strong> หุ้นเติบโตมักใช้เวลานานในการแสดงผล</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="page" id="international-trading">
+      <div class="content-wrapper">
+        <div class="floating-icon"
+          style="position: absolute; top: 17%; left: 4%; z-index: 10; animation: floatInFromLeft 1.6s ease-out;">
+          <img src="3d/globe-3d.png" alt="Globe"
+            style="width: 70px; height: 70px; filter: drop-shadow(0 10px 20px rgba(0,0,0,0.5)); transform: rotate(-25deg);">
+        </div>
+        <div class="floating-icon"
+          style="position: absolute; bottom: 20%; right: 6%; z-index: 10; animation: floatInFromRight 1.9s ease-out 0.4s both;">
+          <img src="3d/rocket-3d.webp" alt="Rocket"
+            style="width: 65px; height: 65px; filter: drop-shadow(0 9px 18px rgba(0,0,0,0.4)); transform: rotate(20deg);">
+        </div>
+        <div class="floating-icon"
+          style="position: absolute; top: 42%; right: 2%; z-index: 10; animation: floatInFromRight 2.1s ease-out 0.8s both;">
+          <img src="3d/chart-line-3d.webp" alt="Chart Line"
+            style="width: 60px; height: 60px; filter: drop-shadow(0 8px 16px rgba(0,0,0,0.4)); transform: rotate(-20deg);">
+        </div>
+        <div class="section-header fade-in">
+          <h2>🌍 การเทรดหุ้นต่างประเทศ 💱</h2>
+          <p>⏰ เข้าใจเวลาและความแตกต่างของตลาดหุ้นทั่วโลก</p>
+        </div>
+
+        <div class="cards-grid stagger-children" style="grid-template-columns: 1fr 1fr; margin-bottom: 30px;">
+          <div class="card">
+            <h4>⏰ เวลาเทรด (Trading Hours)</h4>
+            <p><strong>ตลาดสหรัฐ (NYSE/NASDAQ):</strong> 22:30 - 05:00 น. (เวลาไทย)</p>
+            <p><strong>ตลาดยุโรป:</strong> 15:00 - 23:30 น. (เวลาไทย)</p>
+            <p><strong>ตลาดเอเชีย:</strong> 08:00 - 15:00 น. (เวลาไทย)</p>
+            <p><strong>คำแนะนำ:</strong> ใช้ Pre-market และ After-hours trading</p>
+          </div>
+          <div class="card">
+            <h4>💱 อัตราแลกเปลี่ยน (Currency Risk)</h4>
+            <p><strong>ความเสี่ยง:</strong> ราคาหุ้นขึ้นแต่บาทแข็ง → กำไรลดลง</p>
+            <p><strong>การป้องกัน:</strong> กระจายลงทุนหลายสกุลเงิน</p>
+            <p><strong>สกุลเงินหลัก:</strong> USD, EUR, JPY, GBP</p>
+            <p><strong>คำแนะนำ:</strong> ใช้ DCA เพื่อลดความเสี่ยงอัตราแลกเปลี่ยน</p>
+          </div>
+          <div class="card">
+            <h4>📊 ข้อมูลและข่าวสาร</h4>
+            <p><strong>แหล่งข้อมูล:</strong> Yahoo Finance, Google Finance, TradingView</p>
+            <p><strong>ข่าวสำคัญ:</strong> Fed Meeting, GDP, Inflation Data</p>
+            <p><strong>การวิเคราะห์:</strong> Technical Analysis, Fundamental Analysis</p>
+            <p><strong>คำแนะนำ:</strong> ติดตามข่าวเศรษฐกิจสหรัฐเป็นหลัก</p>
+          </div>
+          <div class="card">
+            <h4>💰 ค่าธรรมเนียมและภาษี</h4>
+            <p><strong>ค่าธรรมเนียม:</strong> Commission, Spread, Currency Exchange</p>
+            <p><strong>ภาษี:</strong> Withholding Tax 15% (หัก ณ ที่จ่าย)</p>
+            <p><strong>การประหยัด:</strong> เลือกโบรกเกอร์ที่มีค่าธรรมเนียมต่ำ</p>
+            <p><strong>คำแนะนำ:</strong> คำนวณต้นทุนทั้งหมดก่อนลงทุน</p>
+          </div>
+        </div>
+
+        <div class="highlight-box fade-in">
+          <h4>💡 เคล็ดลับการเทรดหุ้นต่างประเทศ</h4>
+          <p><strong>1. เริ่มต้นด้วยหุ้นใหญ่:</strong> Apple, Microsoft, Google - มีสภาพคล่องสูง</p>
+          <p><strong>2. ใช้ Stop Loss:</strong> กำหนดจุดขาดทุนที่ยอมรับได้</p>
+          <p><strong>3. ศึกษาตลาด:</strong> เข้าใจวัฒนธรรมการลงทุนของแต่ละประเทศ</p>
+          <p><strong>4. กระจายความเสี่ยง:</strong> ลงทุนในหลายประเทศและหลายอุตสาหกรรม</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="page" id="tax-guide">
+      <div class="content-wrapper">
+        <div class="floating-icon"
+          style="position: absolute; top: 15%; right: 5%; z-index: 10; animation: floatInFromRight 1.8s ease-out;">
+          <img src="3d/calculator-3d.webp" alt="Calculator"
+            style="width: 65px; height: 65px; filter: drop-shadow(0 8px 16px rgba(0,0,0,0.4)); transform: rotate(25deg);">
+        </div>
+        <div class="floating-icon"
+          style="position: absolute; bottom: 24%; left: 3%; z-index: 10; animation: floatInFromLeft 2s ease-out 0.4s both;">
+          <img src="3d/clipboard-3d.png" alt="Clipboard"
+            style="width: 65px; height: 65px; filter: drop-shadow(0 8px 16px rgba(0,0,0,0.4)); transform: rotate(-15deg);">
+        </div>
+        <div class="floating-icon"
+          style="position: absolute; top: 45%; left: 2%; z-index: 10; animation: floatInFromLeft 1.9s ease-out 0.8s both;">
+          <img src="3d/bank-3d.webp" alt="Bank"
+            style="width: 60px; height: 60px; filter: drop-shadow(0 8px 16px rgba(0,0,0,0.4)); transform: rotate(-20deg);">
+        </div>
+        <div class="floating-icon"
+          style="position: absolute; bottom: 8%; right: 3%; z-index: 10; animation: floatInFromRight 2.2s ease-out 1.2s both;">
+          <img src="3d/money-bills-3d.png" alt="Money Bills"
+            style="width: 55px; height: 55px; filter: drop-shadow(0 7px 14px rgba(0,0,0,0.3)); transform: rotate(30deg);">
+        </div>
+        <div class="section-header fade-in">
+          <h2>📋 คู่มือภาษีหุ้นต่างประเทศฉบับสมบูรณ์ 💰</h2>
+          <p>🏦 เข้าใจการคำนวณและจ่ายภาษีจากการลงทุนหุ้นต่างประเทศ</p>
+        </div>
+
+        <div class="cards-grid stagger-children" style="grid-template-columns: 1fr 1fr; margin-bottom: 30px;">
+          <div class="card">
+            <h4>💰 ภาษีหัก ณ ที่จ่าย (Withholding Tax)</h4>
+            <p><strong>อัตรา:</strong> 15% ของปันผลที่ได้รับ</p>
+            <p><strong>การหัก:</strong> โบรกเกอร์หักให้อัตโนมัติ</p>
+            <p><strong>ตัวอย่าง:</strong> ได้ปันผล $100 → จ่ายภาษี $15 → ได้รับจริง $85</p>
+            <p><strong>หมายเหตุ:</strong> ไม่สามารถขอคืนได้</p>
+          </div>
+          <div class="card">
+            <h4>📊 ภาษีเงินได้บุคคลธรรมดา</h4>
+            <p><strong>กำไรจากการขายหุ้น:</strong> ต้องรวมในรายได้ประจำปี</p>
+            <p><strong>การคำนวณ:</strong> ราคาขาย - ราคาซื้อ - ค่าธรรมเนียม</p>
+            <p><strong>อัตรา:</strong> ตามช่วงรายได้ (5%-35%)</p>
+            <p><strong>การยื่น:</strong> ต้องยื่นแบบ ภ.ง.ด.90/91</p>
+          </div>
+          <div class="card">
+            <h4>💹 การคำนวณกำไร/ขาดทุน</h4>
+            <p><strong>วิธี FIFO:</strong> ขายหุ้นที่ซื้อก่อนออกก่อน</p>
+            <p><strong>วิธี Average Cost:</strong> ใช้ราคาเฉลี่ย</p>
+            <p><strong>การบันทึก:</strong> ต้องเก็บหลักฐานการซื้อขาย</p>
+            <p><strong>คำแนะนำ:</strong> ใช้แอปช่วยบันทึกการซื้อขาย</p>
+          </div>
+          <div class="card">
+            <h4>🏦 การยื่นภาษี</h4>
+            <p><strong>ระยะเวลา:</strong> 1 ม.ค. - 31 มี.ค. ของปีถัดไป</p>
+            <p><strong>เอกสาร:</strong> หลักฐานการซื้อขาย, ใบเสร็จค่าธรรมเนียม</p>
+            <p><strong>ช่องทาง:</strong> ยื่นออนไลน์ผ่าน e-filing</p>
+            <p><strong>คำแนะนำ:</strong> ใช้บริการผู้เชี่ยวชาญหากไม่แน่ใจ</p>
+          </div>
+        </div>
+
+        <div class="highlight-box fade-in">
+          <h4>💡 เคล็ดลับการจัดการภาษี</h4>
+          <p><strong>1. เก็บหลักฐาน:</strong> บันทึกการซื้อขายทุกครั้ง</p>
+          <p><strong>2. ใช้แอปช่วย:</strong> Portfolio Tracker, Tax Calculator</p>
+          <p><strong>3. วางแผนภาษี:</strong> กระจายการขายข้ามปี</p>
+          <p><strong>4. ปรึกษาผู้เชี่ยวชาญ:</strong> หากมีรายได้สูงหรือซับซ้อน</p>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="page" id="risk-management">
+      <div class="content-wrapper">
+        <div class="floating-icon"
+          style="position: absolute; top: 15%; right: 8%; z-index: 10; animation: floatInFromRight 1.8s ease-out;">
+          <img src="3d/calculator-3d.webp" alt="Calculator"
+            style="width: 80px; height: 80px; filter: drop-shadow(0 8px 16px rgba(0,0,0,0.4)); transform: rotate(15deg);">
+        </div>
+        <div class="floating-icon"
+          style="position: absolute; bottom: 20%; left: 5%; z-index: 10; animation: floatInFromLeft 2s ease-out 0.4s both;">
+          <img src="3d/money-bills-3d.png" alt="Money Bills"
+            style="width: 70px; height: 70px; filter: drop-shadow(0 8px 16px rgba(0,0,0,0.4)); transform: rotate(-10deg);">
+        </div>
+        <div class="floating-icon"
+          style="position: absolute; top: 45%; left: 3%; z-index: 10; animation: floatInFromLeft 1.9s ease-out 0.8s both;">
+          <img src="3d/bank-3d.webp" alt="Bank"
+            style="width: 65px; height: 65px; filter: drop-shadow(0 7px 14px rgba(0,0,0,0.4)); transform: rotate(-20deg);">
+        </div>
+        <div class="floating-icon"
+          style="position: absolute; bottom: 8%; right: 12%; z-index: 10; animation: floatInFromRight 2.2s ease-out 1.2s both;">
+          <img src="3d/chart-line-3d.webp" alt="Chart Line"
+            style="width: 60px; height: 60px; filter: drop-shadow(0 6px 12px rgba(0,0,0,0.3)); transform: rotate(30deg);">
+        </div>
+        <div class="section-header fade-in">
+          <h2>การจัดการความเสี่ยงและจิตวิทยาการลงทุน</h2>
+          <p>การลงทุนที่ประสบความสำเร็จ ไม่ได้วัดกันที่กำไรสูงสุด แต่วัดกันที่ว่าคุณ "อยู่รอด" ในตลาดได้นานแค่ไหน</p>
+        </div>
+        <div class="risk-grid stagger-children">
+          <div>
+            <h3>คุณรับความเสี่ยง (Risk Tolerance) ได้แค่ไหน?</h3>
+            <p>ลองถามตัวเอง: "ถ้าพรุ่งนี้พอร์ตลงทุน 100,000 บาท ลดลงเหลือ 90,000 บาท (-10%) ฉันจะรู้สึกอย่างไร?"</p>
+            <ul>
+              <li><b>ก. เฉยๆ, ซื้อเพิ่ม:</b> รับความเสี่ยงได้สูง</li>
+              <li><b>ข. กังวล, ถือต่อ:</b> รับความเสี่ยงได้ปานกลาง</li>
+              <li><b>ค. เครียด, ขายทิ้ง:</b> รับความเสี่ยงได้ต่ำ</li>
+            </ul>
+
+            <div class="story-section"
+              style="background: rgba(255, 107, 53, 0.1); padding: 20px; border-radius: 10px; margin-top: 20px;">
+              <h4 style="color: var(--dark); margin-bottom: 10px;">💭 บทเรียนสำคัญ: การรับมือกับความเสี่ยง</h4>
+              <p style="color: #555; line-height: 1.5; font-size: 0.95rem; margin-bottom: 10px;">
+                ความผันผวนของตลาดเป็นเรื่องปกติที่นักลงทุนทุกคนต้องเจอ
+                การมีเงินเย็นและจิตใจที่แข็งแกร่งจะช่วยให้คุณผ่านพ้นช่วงเวลาที่ยากลำบากได้
+              </p>
+              <div style="background: rgba(255, 255, 255, 0.7); padding: 15px; border-radius: 8px; margin-top: 10px;">
+                <h6 style="color: var(--primary); margin-bottom: 8px;">🎯 บทเรียนที่ได้</h6>
+                <ul style="margin: 0; padding-left: 15px; font-size: 0.9rem;">
+                  <li>ความผันผวนเป็นเรื่องปกติของตลาด</li>
+                  <li>เงินเย็นช่วยให้อดทนได้มากขึ้น</li>
+                  <li>การถือยาวมักจะได้ผลดีกว่า</li>
+                  <li>อย่าตัดสินใจด้วยอารมณ์</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <h4>ระดับความเครียด (Stress Level)</h4>
+            <p>ความเสี่ยงต่ำ</p>
+            <div class="progress-bar">
+              <div data-width="25%"></div>
+            </div>
+            <p>ความเสี่ยงปานกลาง</p>
+            <div class="progress-bar">
+              <div data-width="50%"></div>
+            </div>
+            <p>ความเสี่ยงสูง</p>
+            <div class="progress-bar">
+              <div data-width="85%"></div>
+            </div>
+
+            <div class="card-details" style="display: none;">
+              <p><strong>🎯 เคล็ดลับ:</strong> เริ่มต้นด้วยความเสี่ยงต่ำก่อน แล้วค่อยๆ เพิ่มขึ้นเมื่อมีประสบการณ์มากขึ้น
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="page" id="glossary">
+      <div class="content-wrapper">
+        <div class="floating-icon"
+          style="position: absolute; top: 15%; right: 8%; z-index: 10; animation: floatInFromRight 1.8s ease-out;">
+          <img src="3d/clipboard-3d.png" alt="Clipboard"
+            style="width: 80px; height: 80px; filter: drop-shadow(0 8px 16px rgba(0,0,0,0.4)); transform: rotate(15deg);">
+        </div>
+        <div class="floating-icon"
+          style="position: absolute; bottom: 20%; left: 5%; z-index: 10; animation: floatInFromLeft 2s ease-out 0.4s both;">
+          <img src="3d/calculator-3d.webp" alt="Calculator"
+            style="width: 70px; height: 70px; filter: drop-shadow(0 8px 16px rgba(0,0,0,0.4)); transform: rotate(-10deg);">
+        </div>
+        <div class="floating-icon"
+          style="position: absolute; top: 45%; left: 3%; z-index: 10; animation: floatInFromLeft 1.9s ease-out 0.8s both;">
+          <img src="3d/bank-3d.webp" alt="Bank"
+            style="width: 65px; height: 65px; filter: drop-shadow(0 7px 14px rgba(0,0,0,0.4)); transform: rotate(-20deg);">
+        </div>
+        <div class="floating-icon"
+          style="position: absolute; bottom: 8%; right: 12%; z-index: 10; animation: floatInFromRight 2.2s ease-out 1.2s both;">
+          <img src="3d/chart-line-3d.webp" alt="Chart Line"
+            style="width: 60px; height: 60px; filter: drop-shadow(0 6px 12px rgba(0,0,0,0.3)); transform: rotate(30deg);">
+        </div>
+        
+        <div class="section-header fade-in">
+          <h2>📚 คำศัพท์เฉพาะการลงทุน 💡</h2>
+          <p>🎯 เรียนรู้คำศัพท์สำคัญที่นักลงทุนต้องรู้</p>
+        </div>
+
+        <div class="cards-grid stagger-children" style="grid-template-columns: 1fr 1fr; margin-bottom: 30px;">
+          <div class="card">
+            <h4>📈 ติดดอย (Bag Holder)</h4>
+            <p><strong>ความหมาย:</strong> นักลงทุนที่ถือหุ้นที่ราคาตกหนักและไม่กล้าขายขาดทุน</p>
+          </div>
+          
+          <div class="card">
+            <h4>🎣 ล่อเม่า (Pump & Dump)</h4>
+            <p><strong>ความหมาย:</strong> การปล่อยข่าวดีเพื่อให้ราคาหุ้นขึ้น แล้วขายทิ้งให้คนอื่นรับกรรม</p>
+          </div>
+          
+          <div class="card">
+            <h4>🛡️ แนวรับ (Support Level)</h4>
+            <p><strong>ความหมาย:</strong> ระดับราคาที่หุ้นมักจะไม่ตกต่ำกว่า เพราะมีแรงซื้อเข้ามา</p>
+          </div>
+          
+          <div class="card">
+            <h4>🚧 แนวต้าน (Resistance Level)</h4>
+            <p><strong>ความหมาย:</strong> ระดับราคาที่หุ้นมักจะไม่ขึ้นเกิน เพราะมีแรงขายออกมา</p>
+          </div>
+          
+          <div class="card">
+            <h4>💥 Breakout</h4>
+            <p><strong>ความหมาย:</strong> การที่ราคาหุ้นทะลุแนวต้านขึ้นไป หรือทะลุแนวรับลงมา</p>
+          </div>
+          
+          <div class="card">
+            <h4>📊 Volume</h4>
+            <p><strong>ความหมาย:</strong> ปริมาณการซื้อขายหุ้นในแต่ละวัน</p>
+          </div>
+          
+          <div class="card">
+            <h4>🎯 Stop Loss</h4>
+            <p><strong>ความหมาย:</strong> การตั้งราคาขายอัตโนมัติเมื่อหุ้นตกถึงระดับที่กำหนด</p>
+          </div>
+          
+          <div class="card">
+            <h4>🚀 Take Profit</h4>
+            <p><strong>ความหมาย:</strong> การตั้งราคาขายอัตโนมัติเมื่อหุ้นขึ้นถึงเป้าหมายกำไร</p>
+          </div>
+          
+          <div class="card">
+            <h4>📉 Correction</h4>
+            <p><strong>ความหมาย:</strong> การปรับตัวลงของราคาหุ้นหลังจากขึ้นมาแล้ว</p>
+          </div>
+          
+          <div class="card">
+            <h4>🎢 Volatility</h4>
+            <p><strong>ความหมาย:</strong> ความผันผวนของราคาหุ้น</p>
+          </div>
+          
+          <div class="card">
+            <h4>💰 Dividend Yield</h4>
+            <p><strong>ความหมาย:</strong> อัตราผลตอบแทนจากปันผลต่อราคาหุ้น</p>
+          </div>
+          
+          <div class="card">
+            <h4>📊 P/E Ratio</h4>
+            <p><strong>ความหมาย:</strong> อัตราส่วนราคาต่อกำไรต่อหุ้น</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="page" id="footer-page">
+      <div class="content-wrapper fade-in">
+        <div class="floating-icon" style="position: absolute; top: 10%; right: 5%; z-index: 1;">
+          <img src="3d/rocket-3d.webp" alt="Rocket"
+            style="width: 60px; height: 60px; filter: drop-shadow(0 6px 12px rgba(0,0,0,0.3)); opacity: 0.8;">
+        </div>
+        <div class="floating-icon" style="position: absolute; bottom: 25%; left: 2%; z-index: 1;">
+          <img src="3d/diamond-3d.webp" alt="Diamond"
+            style="width: 55px; height: 55px; filter: drop-shadow(0 6px 12px rgba(0,0,0,0.3)); opacity: 0.8;">
+        </div>
+        <div class="floating-icon" style="position: absolute; top: 35%; left: 1%; z-index: 1;">
+          <img src="3d/atom-3d.png" alt="Atom"
+            style="width: 50px; height: 50px; filter: drop-shadow(0 5px 10px rgba(0,0,0,0.3)); opacity: 0.8;">
+        </div>
+        <div class="floating-icon" style="position: absolute; bottom: 5%; right: 8%; z-index: 1;">
+          <img src="3d/globe-3d.png" alt="Globe"
+            style="width: 45px; height: 45px; filter: drop-shadow(0 4px 8px rgba(0,0,0,0.3)); opacity: 0.8;">
+        </div>
+        <h2>🎯 สรุปการเดินทาง: จากมือใหม่สู่นักลงทุน</h2>
+        <div class="cards-grid stagger-children" style="grid-template-columns: 1fr 1fr; margin-bottom: 40px;">
+          <div class="card">
+            <h4>✅ สิ่งที่คุณได้เรียนรู้</h4>
+            <ul style="text-align: left; padding-left: 20px;">
+              <li>เข้าใจหลักการพื้นฐานของหุ้น</li>
+              <li>รู้จักความสำคัญของ "เงินเย็น"</li>
+              <li>เลือกแอปเทรดที่เหมาะสม</li>
+              <li>เข้าใจกลไกตลาดและภาษี</li>
+              <li>จัดการความเสี่ยงอย่างมีสติ</li>
+            </ul>
+            <div class="card-details" style="display: none;">
+              <p><strong>💡 ประสบการณ์:</strong> การเรียนรู้ครั้งนี้จะช่วยให้คุณเริ่มต้นการลงทุนได้อย่างมั่นใจมากขึ้น
+              </p>
+            </div>
+          </div>
+          <div class="card">
+            <h4>🚀 ขั้นตอนถัดไป</h4>
+            <ol style="text-align: left; padding-left: 20px;">
+              <li>เตรียมเงินฉุกเฉิน 6 เดือน</li>
+              <li>เปิดบัญชีโบรกเกอร์</li>
+              <li>เริ่มต้นด้วยเงินจำนวนน้อย</li>
+              <li>ศึกษาบริษัทก่อนลงทุน</li>
+              <li>ใช้กลยุทธ์ DCA</li>
+              <li>อดทนและมีวินัย</li>
+            </ol>
+            <div class="card-details" style="display: none;">
+              <p><strong>🎯 เคล็ดลับ:</strong> เริ่มต้นด้วยเงินจำนวนน้อยเพื่อเรียนรู้และสร้างประสบการณ์ก่อน</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="experience-section book-chapter" style="margin-bottom: 30px;">
+          <h3 style="color: var(--primary); margin-bottom: 20px; text-align: center;">📖 ประสบการณ์การลงทุนจากผู้เขียน
+          </h3>
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+            <div class="book-content">
+              <h4 style="color: var(--dark); margin-bottom: 10px;">💭 ความคิดแรกเริ่ม</h4>
+              <p style="color: #555; line-height: 1.6;">
+                เมื่อเริ่มต้นลงทุน ผมก็เหมือนคนทั่วไปที่กลัวความเสี่ยง แต่เมื่อเข้าใจหลักการของ "เงินเย็น" แล้ว
+                การลงทุนกลายเป็นเรื่องที่น่าสนใจและไม่น่ากลัว
+              </p>
+              <div class="book-quote">
+                "การลงทุนที่ดีที่สุดคือการลงทุนในความรู้ของตัวเอง"
+              </div>
+            </div>
+            <div class="book-content">
+              <h4 style="color: var(--dark); margin-bottom: 10px;">🎯 บทเรียนสำคัญ</h4>
+              <p style="color: #555; line-height: 1.6;">
+                การศึกษาและทำความเข้าใจก่อนลงทุนจะช่วยลดความเสี่ยงได้มาก การมีวินัยและอดทนเป็นกุญแจสำคัญสู่ความสำเร็จ
+              </p>
+              <div class="book-quote">
+                "อย่าให้อารมณ์เป็นตัวตัดสินใจในการลงทุน"
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="highlight-box"
+          style="background: rgba(255, 107, 53, 0.1); border-color: var(--primary); margin-bottom: 30px;">
+          <h4>⚠️ คำเตือนสำคัญ (Disclaimer)</h4>
+          <p><strong>เงินของคุณคือความรับผิดชอบของคุณ</strong></p>
+          <p>ข้อมูลในคู่มือนี้เป็นเพียงแนวทางการศึกษา ไม่ใช่คำแนะนำการลงทุน ไม่มีผลประโยชน์ทับซ้อน</p>
+          <p>การลงทุนมีความเสี่ยง คุณอาจได้รับผลตอบแทนสูงกว่าหรือต่ำกว่าเงินต้น</p>
+          <p><strong>คุณต้องศึกษาและตัดสินใจลงทุนด้วยตนเองเสมอ</strong></p>
+        </div>
+
+        <div class="story-section" style="text-align: center; margin-top: 40px;">
+          <div
+            style="background: linear-gradient(135deg, rgba(255, 107, 53, 0.1) 0%, rgba(78, 205, 196, 0.1) 100%); padding: 30px; border-radius: 20px; margin-bottom: 20px;">
+            <p style="font-size: 1.1rem; color: #555; margin-bottom: 15px;">
+              💙 <strong>ขอบคุณที่ใช้เวลาเรียนรู้ไปด้วยกัน</strong>
+            </p>
+            <p style="font-size: 1rem; color: #666; margin-bottom: 15px;">
+              การลงทุนคือการเดินทางที่ไม่มีจุดสิ้นสุด แต่ทุกก้าวจะทำให้คุณเก่งขึ้น
+            </p>
+            <p style="font-size: 1rem; color: #666;">
+              🎓 <strong>จำไว้เสมอ: การลงทุนที่ดีที่สุด คือการลงทุนในความรู้ของตัวเอง</strong>
+            </p>
+          </div>
+
+          <div style="border-top: 2px solid #eee; padding-top: 20px; margin-top: 20px;">
+            <p style="font-size: 0.9rem; color: #888; margin-bottom: 10px;">
+              📚 สร้างโดย PUNN | เวอร์ชัน 2024 | Interactive Investment Guidebook
+            </p>
+            <p style="font-size: 1rem; color: var(--primary); font-weight: 600;">
+              🚀 Happy Investing! 📈
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+
+
+  <!-- Floating Particles -->
+  <div class="particles" id="particles-container"></div>
+
+  <script></script>
+  <div class="modal-content">
+    <span class="close-btn">&times;</span>
+    <h3>💰 ซื้อถูก ขายแพง: ง่ายกว่าที่คิด?</h3>
+    <p>หลักการนี้ฟังดูง่าย แต่ในความเป็นจริง...</p>
+    <h4>🤔 ปัญหาที่พบบ่อย:</h4>
+    <ul>
+      <li><strong>ความโลภ:</strong> เห็นหุ้นขึ้น อยากซื้อตาม (ซื้อแพง)</li>
+      <li><strong>ความกลัว:</strong> เห็นหุ้นลง รีบขายทิ้ง (ขายถูก)</li>
+      <li><strong>FOMO:</strong> กลัวพลาดโอกาส ซื้อโดยไม่ศึกษา</li>
+    </ul>
+    <h4>💡 เคล็ดลับ:</h4>
+    <p>ใช้กลยุทธ์ <strong>Dollar Cost Averaging (DCA)</strong> - ซื้อเป็นงวดๆ เดือนละนิดหน่อย ไม่ต้องเดาจังหวะ!</p>
+  </div>
+  </div>
+
+  <div id="supply-demand-popup" class="modal">
+    <div class="modal-content">
+      <span class="close-btn">&times;</span>
+      <h3>⚖️ อุปสงค์ vs อุปทาน: เกมแห่งจิตวิทยา</h3>
+      <p>ราคาหุ้นไม่ได้ขึ้นลงแค่เพราะตัวเลข แต่ขึ้นอยู่กับ <strong>ความรู้สึก</strong> ของนักลงทุนด้วย!</p>
+      <h4>🧠 จิตวิทยาตลาด:</h4>
+      <ul>
+        <li><strong>Bull Market:</strong> ทุกคนมองโลกในแง่ดี → ซื้อเพิ่ม → ราคาขึ้น</li>
+        <li><strong>Bear Market:</strong> ทุกคนกลัว → ขายทิ้ง → ราคาลง</li>
+        <li><strong>News Impact:</strong> ข่าวดี/ข่าวร้าย มีผลต่อความรู้สึกมากกว่าข้อเท็จจริง</li>
+      </ul>
+      <p><strong>เคล็ดลับ:</strong> "Be greedy when others are fearful, be fearful when others are greedy" - Warren
+        Buffett</p>
+    </div>
+  </div>
+
+  <div id="cold-money-popup" class="modal">
+    <div class="modal-content">
+      <span class="close-btn">&times;</span>
+      <h3>❄️ เงินเย็น: อาวุธลับของนักลงทุนมืออาชีพ</h3>
+      <p>เงินเย็นคือ "ซูเปอร์พาวเวอร์" ที่ทำให้คุณลงทุนได้อย่างสงบ ไม่ต้องกังวลเรื่องเงินใช้ประจำวัน</p>
+      <h4>🎯 ประโยชน์ของเงินเย็น:</h4>
+      <ul>
+        <li><strong>จิตใจสงบ:</strong> ไม่ต้องดูราคาหุ้นทุกวัน</li>
+        <li><strong>รอจังหวะได้:</strong> ไม่ต้องรีบขายเมื่อราคาลง</li>
+        <li><strong>ซื้อเพิ่มได้:</strong> เมื่อราคาลงมาก สามารถซื้อเพิ่มได้</li>
+        <li><strong>Compound Interest:</strong> ให้เวลากับการเติบโตแบบทบต้น</li>
+      </ul>
+      <p><strong>จำไว้:</strong> การลงทุนที่ดีที่สุด คือการลงทุนที่ไม่กระทบการนอนหลับของคุณ!</p>
+    </div>
+  </div>
+
+  <div id="emergency-fund-popup" class="modal">
+    <div class="modal-content">
+      <span class="close-btn">&times;</span>
+      <h3>🛡️ เงินฉุกเฉิน: เกราะป้องกันชีวิต</h3>
+      <p>เงินฉุกเฉิน คือ "ประกันภัย" ที่ดีที่สุดที่คุณสามารถมีได้</p>
+      <h4>📊 สถิติที่น่าสนใจ:</h4>
+      <ul>
+        <li><strong>60%</strong> ของคนไทยไม่มีเงินฉุกเฉิน</li>
+        <li><strong>40%</strong> ไม่สามารถหาเงิน 10,000 บาทได้ภายใน 7 วัน</li>
+        <li><strong>COVID-19:</strong> หลายคนต้องขายหุ้นขาดทุนเพื่อใช้จ่าย</li>
+      </ul>
+      <h4>💡 เงินฉุกเฉินควรเก็บไว้ที่ไหน?</h4>
+      <ul>
+        <li><strong>บัญชีออมทรัพย์:</strong> เข้าถึงได้ง่าย ดอกเบี้ยต่ำ</li>
+        <li><strong>Fixed Deposit:</strong> ดอกเบี้ยสูงกว่า แต่ต้องแจ้งล่วงหน้า</li>
+        <li><strong>Money Market Fund:</strong> สภาพคล่องดี ผลตอบแทนปานกลาง</li>
+      </ul>
+    </div>
+  </div>
+
+  <div id="investment-mindset-popup" class="modal">
+    <div class="modal-content">
+      <span class="close-btn">&times;</span>
+      <h3>🧠 จิตวิทยาเงินเย็น: เปลี่ยนมุมมองเปลี่ยนชีวิต</h3>
+      <p>การมีเงินเย็นจะเปลี่ยนพฤติกรรมการลงทุนของคุณอย่างสิ้นเชิง</p>
+      <h4>😰 เมื่อใช้เงินร้อนลงทุน:</h4>
+      <ul>
+        <li>ดูราคาหุ้นทุกวัน แม้กระทั่งทุกชั่วโมง</li>
+        <li>เครียดเมื่อราคาลง กลัวจะไม่มีเงินใช้</li>
+        <li>ตัดสินใจด้วยอารมณ์ มากกว่าเหตุผล</li>
+        <li>ขายทิ้งเมื่อราคาลง (ขายขาดทุน)</li>
+      </ul>
+      <h4>😌 เมื่อใช้เงินเย็นลงทุน:</h4>
+      <ul>
+        <li>มองการลงทุนเป็นเรื่องระยะยาว</li>
+        <li>ไม่ตื่นตระหนกเมื่อตลาดผันผวน</li>
+        <li>มีเวลาศึกษาและวิเคราะห์อย่างรอบคอบ</li>
+        <li>สามารถ "ซื้อเพิ่ม" เมื่อราคาลงได้</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Additional Popups -->
+  <div id="global-market-popup" class="modal">
+    <div class="modal-content">
+      <span class="close-btn">&times;</span>
+      <h3>🌍 ตลาดหุ้นโลก: เปิดประตูสู่โอกาสไร้ขีดจำกัด</h3>
+      <h4>📊 ตลาดหุ้นใหญ่ที่สุดในโลก:</h4>
+      <ul>
+        <li><strong>🇺🇸 NYSE (New York Stock Exchange):</strong> มูลค่า 26 ล้านล้านดอลลาร์</li>
+        <li><strong>🇺🇸 NASDAQ:</strong> บ้านของ Tech Giants อย่าง Apple, Microsoft</li>
+        <li><strong>🇯🇵 Tokyo Stock Exchange:</strong> ตลาดใหญ่ที่สุดในเอเชีย</li>
+        <li><strong>🇬🇧 London Stock Exchange:</strong> ประตูสู่ยุโรป</li>
+      </ul>
+      <h4>💡 ทำไมต้องลงทุนต่างประเทศ?</h4>
+      <ul>
+        <li><strong>Diversification:</strong> กระจายความเสี่ยงไม่ผูกติดแค่ประเทศเดียว</li>
+        <li><strong>Growth Opportunities:</strong> เข้าถึงบริษัทเติบโตระดับโลก</li>
+        <li><strong>Currency Hedge:</strong> ป้องกันความเสี่ยงจากค่าเงินบาทอ่อน</li>
+      </ul>
+    </div>
+  </div>
+
+  <div id="currency-exchange-popup" class="modal">
+    <div class="modal-content">
+      <span class="close-btn">&times;</span>
+      <h3>💱 แลกเงิน: เกมซ่อนเร้นที่ต้องรู้</h3>
+      <p>การแลกเปลี่ยนเงินตราไม่ใช่แค่เรื่องคณิตศาสตร์ แต่เป็นเรื่องของ <strong>จังหวะ</strong> ด้วย!</p>
+      <h4>💰 ตัวอย่างการคำนวณ:</h4>
+      <p><strong>ลงทุน 100,000 บาท ในหุ้น Apple</strong></p>
+      <ul>
+        <li>อัตราแลกเปลี่ยน: 35 บาท/ดอลลาร์</li>
+        <li>ได้เงินดอลลาร์: 100,000 ÷ 35 = 2,857 USD</li>
+        <li>ซื้อหุ้น Apple ที่ 190 USD/หุ้น = 15 หุ้น</li>
+      </ul>
+      <h4>⚠️ ความเสี่ยงอัตราแลกเปลี่ยน:</h4>
+      <ul>
+        <li><strong>บาทแข็ง:</strong> กำไรจากหุ้นอาจหายไปเพราะแลกเงินกลับได้น้อย</li>
+        <li><strong>บาทอ่อน:</strong> ได้กำไรเพิ่มจากการแลกเงิน</li>
+      </ul>
+      <p><strong>เคล็ดลับ:</strong> ใช้กลยุทธ์ DCA ในการแลกเงินด้วย!</p>
+    </div>
+  </div>
+
+  <div id="broker-role-popup" class="modal">
+    <div class="modal-content">
+      <span class="close-btn">&times;</span>
+      <h3>🏢 โบรกเกอร์: สะพานเชื่อมสู่ตลาดโลก</h3>
+      <p>โบรกเกอร์ไม่ใช่แค่ "แอป" แต่เป็น <strong>ประตูสู่ตลาดการเงินโลก</strong></p>
+      <h4>🔧 บริการที่โบรกเกอร์ให้:</h4>
+      <ul>
+        <li><strong>Order Execution:</strong> ส่งคำสั่งซื้อขายไปยังตลาด</li>
+        <li><strong>Custody Service:</strong> เก็บรักษาหุ้นในนามคุณ</li>
+        <li><strong>Currency Exchange:</strong> แลกเปลี่ยนเงินตราอัตโนมัติ</li>
+        <li><strong>Tax Reporting:</strong> รายงานภาษีต่างประเทศ</li>
+        <li><strong>Research & Analysis:</strong> ข้อมูลวิเคราะห์หุ้น</li>
+      </ul>
+      <h4>💸 โครงสร้างค่าธรรมเนียม:</h4>
+      <ul>
+        <li><strong>Commission:</strong> ค่าคอมมิชชั่นต่อการซื้อขาย</li>
+        <li><strong>Spread:</strong> ส่วนต่างอัตราแลกเปลี่ยน</li>
+        <li><strong>Custody Fee:</strong> ค่าเก็บรักษาหุ้น (บางโบรกเกอร์)</li>
+      </ul>
+      <p><strong>เลือกโบรกเกอร์อย่างไร?</strong> ดูที่ความน่าเชื่อถือ, ค่าธรรมเนียม, และเครื่องมือที่ให้</p>
+    </div>
+  </div>
+
+  <!-- Floating Particles -->
+  <div class="particles" id="particles-container"></div>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const scrollContainer = document.getElementById('scroll-container');
+      const pages = document.querySelectorAll('.page');
+      const navLinks = document.querySelectorAll('.side-nav a');
+
+      // --- Create floating particles ---
+      function createParticles() {
+        const particlesContainer = document.getElementById('particles-container');
+        if (!particlesContainer) return;
+
+        particlesContainer.innerHTML = ''; // Clear existing particles
+
+        // Create sparkle particles with predefined positions
+        for (let i = 1; i <= 8; i++) {
+          const particle = document.createElement('div');
+          particle.className = `particle sparkle-${i}`;
+          particlesContainer.appendChild(particle);
+        }
+
+        // Create additional random sparkles
+        for (let i = 0; i < 20; i++) {
+          const particle = document.createElement('div');
+          particle.className = 'particle';
+          particle.style.top = Math.random() * 100 + '%';
+          particle.style.left = Math.random() * 100 + '%';
+          particle.style.width = (Math.random() * 3 + 2) + 'px';
+          particle.style.height = particle.style.width;
+          particle.style.animationDelay = Math.random() * 4 + 's';
+          particlesContainer.appendChild(particle);
+        }
+      }
+      createParticles();
+
+
+
+      document.addEventListener('keydown', (e) => {
+        if (e.key === "Escape") {
+          modals.forEach(closeModal);
+        }
+      })
+
+
+      // --- Enhanced navigation highlighting with animations ---
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          const navLink = document.querySelector(`.side-nav a[href="#${entry.target.id}"]`);
+          if (entry.isIntersecting) {
+            navLinks.forEach(link => link.classList.remove('active'));
+            if (navLink) navLink.classList.add('active');
+
+            // Trigger page animations when section becomes visible
+            triggerPageAnimations(entry.target);
+
+            // Animate progress bars when risk management section is active
+            if (entry.target.id === 'risk-management') {
+              const progressBars = entry.target.querySelectorAll('.progress-bar div');
+              progressBars.forEach(bar => {
+                bar.style.width = bar.dataset.width;
+              });
+            }
+          } else {
+            // Reset animations when leaving page
+            entry.target.classList.remove('page-animate');
+            const animatedElements = entry.target.querySelectorAll('.section-header, .card, .highlight-box, .apps-grid, .app-card, .bidask-container, .stock-grid, .stock-placeholder, .risk-grid > div');
+            animatedElements.forEach(el => {
+              el.style.animation = 'none';
+            });
+          }
+        });
+      }, {
+        root: scrollContainer,
+        threshold: 0.3
+      });
+
+      // Function to trigger page animations
+      function triggerPageAnimations(page) {
+        // Check if already animated to avoid re-triggering
+        if (page.classList.contains('page-animate')) {
+          return;
+        }
+
+        // Check if page has been viewed before
+        if (page.classList.contains('page-viewed')) {
+          // Show all elements immediately without animation
+          showAllElementsImmediately(page);
+          return;
+        }
+
+        // Add page-animate class to enable animations
+        page.classList.add('page-animate');
+
+        // Mark page as viewed after animation completes
+        setTimeout(() => {
+          page.classList.add('page-viewed');
+        }, 5000); // After 5 seconds, mark as viewed
+
+        // Elements are handled by CSS, no need to hide them again
+
+        // Sequential animation trigger
+        setTimeout(() => {
+          // Step 1: Animate section header with slower animation
+          const sectionHeader = page.querySelector('.section-header');
+          if (sectionHeader) {
+            sectionHeader.style.opacity = '0';
+            sectionHeader.style.transform = 'translateY(30px)';
+            sectionHeader.style.transition = 'opacity 1.2s ease-in-out, transform 1.2s ease-in-out';
+
+            setTimeout(() => {
+              sectionHeader.style.opacity = '1';
+              sectionHeader.style.transform = 'translateY(0)';
+            }, 200);
+          }
+
+          // Step 2: Animate cards (0.5s delay)
+          const cards = page.querySelectorAll('.card');
+          cards.forEach((card, index) => {
+            setTimeout(() => {
+              card.style.transform = 'translateY(20px)';
+              card.style.transition = 'opacity 0.8s ease-in-out, transform 0.8s ease-in-out';
+
+              setTimeout(() => {
+                card.style.opacity = '1';
+                card.style.transform = 'translateY(0)';
+              }, 50);
+            }, 500 + (index * 150));
+          });
+
+          // Step 3: Animate highlight boxes (2.5s delay)
+          const highlightBox = page.querySelector('.highlight-box');
+          if (highlightBox) {
+            highlightBox.style.transform = 'translateY(20px)';
+            highlightBox.style.transition = 'opacity 1s ease-in-out, transform 1s ease-in-out';
+
+            setTimeout(() => {
+              highlightBox.style.opacity = '1';
+              highlightBox.style.transform = 'translateY(0)';
+            }, 2500);
+          }
+
+          // Step 4: Animate stock placeholders (1s delay)
+          const stockPlaceholders = page.querySelectorAll('.stock-placeholder');
+          stockPlaceholders.forEach((placeholder, index) => {
+            setTimeout(() => {
+              placeholder.style.transform = 'translateY(20px)';
+              placeholder.style.transition = 'opacity 0.8s ease-in-out, transform 0.8s ease-in-out';
+
+              setTimeout(() => {
+                placeholder.style.opacity = '1';
+                placeholder.style.transform = 'translateY(0)';
+              }, 50);
+            }, 1000 + (index * 150));
+          });
+
+          // Step 6: Animate bidask container (2.5s delay)
+          const bidaskContainer = page.querySelector('.bidask-container');
+          if (bidaskContainer) {
+            // Skip animation for bidask page as requested
+            if (page.id !== 'bidask') {
+              bidaskContainer.style.transform = 'translateY(20px)';
+              bidaskContainer.style.transition = 'opacity 0.8s ease-in-out, transform 0.8s ease-in-out';
+
+              setTimeout(() => {
+                bidaskContainer.style.opacity = '1';
+                bidaskContainer.style.transform = 'translateY(0)';
+              }, 2500);
+            }
+          }
+
+          // Step 7: Animate risk grid divs (2.5s delay)
+          const riskGridDivs = page.querySelectorAll('.risk-grid > div');
+          riskGridDivs.forEach((div, index) => {
+            setTimeout(() => {
+              div.style.transform = 'translateY(20px)';
+              div.style.transition = 'opacity 0.8s ease-in-out, transform 0.8s ease-in-out';
+
+              setTimeout(() => {
+                div.style.opacity = '1';
+                div.style.transform = 'translateY(0)';
+              }, 50);
+            }, 2500 + (index * 200));
+          });
+
+          // Step 5: Animate story sections (3s delay) - Skip for page 4
+          if (page.id !== 'money-intro') {
+            const storySections = page.querySelectorAll('.story-section');
+            storySections.forEach((section, index) => {
+              setTimeout(() => {
+                section.style.transform = 'translateY(20px)';
+                section.style.transition = 'opacity 1s ease-in-out, transform 1s ease-in-out';
+
+                setTimeout(() => {
+                  section.style.opacity = '1';
+                  section.style.transform = 'translateY(0)';
+                }, 100);
+              }, 3000 + (index * 300));
+            });
+          }
+
+          // Special handling for specific pages
+          if (page.id === 'investor-types') {
+            // Override timing for investor types page
+            const sectionHeader = page.querySelector('.section-header');
+            if (sectionHeader) {
+              sectionHeader.style.transform = 'translateY(20px)';
+              sectionHeader.style.transition = 'opacity 0.8s ease-in-out, transform 0.8s ease-in-out';
+
+              setTimeout(() => {
+                sectionHeader.style.opacity = '1';
+                sectionHeader.style.transform = 'translateY(0)';
+              }, 500);
+            }
+          }
+
+          if (page.id === 'tax-guide') {
+            // Override timing for tax guide page
+            const storySections = page.querySelectorAll('.story-section');
+            storySections.forEach((section, index) => {
+              section.style.transform = 'translateY(20px)';
+              section.style.transition = 'opacity 0.8s ease-in-out, transform 0.8s ease-in-out';
+
+              setTimeout(() => {
+                section.style.opacity = '1';
+                section.style.transform = 'translateY(0)';
+              }, 3500 + (index * 300));
+            });
+          }
+
+          if (page.id === 'footer-page') {
+            // Enhanced timing for footer page with proper sequence
+            const cards = page.querySelectorAll('.card');
+            const experienceSection = page.querySelector('.experience-section');
+            const disclaimer = page.querySelector('.highlight-box');
+            const storySections = page.querySelectorAll('.story-section');
+            const bookContents = page.querySelectorAll('.book-content');
+
+            // Animate cards first (1.2s)
+            cards.forEach((card, index) => {
+              setTimeout(() => {
+                card.style.transform = 'translateY(20px)';
+                card.style.transition = 'opacity 0.8s ease-in-out, transform 0.8s ease-in-out';
+
+                setTimeout(() => {
+                  card.style.opacity = '1';
+                  card.style.transform = 'translateY(0)';
+                }, 50);
+              }, 1200 + (index * 200));
+            });
+
+            // Animate experience section (2s)
+            if (experienceSection) {
+              setTimeout(() => {
+                experienceSection.style.transform = 'translateY(20px)';
+                experienceSection.style.transition = 'opacity 0.8s ease-in-out, transform 0.8s ease-in-out';
+
+                setTimeout(() => {
+                  experienceSection.style.opacity = '1';
+                  experienceSection.style.transform = 'translateY(0)';
+                }, 50);
+              }, 2000);
+            }
+
+            // Animate book contents (2.3s)
+            bookContents.forEach((content, index) => {
+              setTimeout(() => {
+                content.style.transform = 'translateY(20px)';
+                content.style.transition = 'opacity 0.8s ease-in-out, transform 0.8s ease-in-out';
+
+                setTimeout(() => {
+                  content.style.opacity = '1';
+                  content.style.transform = 'translateY(0)';
+                }, 50);
+              }, 2300 + (index * 150));
+            });
+
+            // Animate disclaimer (2.8s)
+            if (disclaimer) {
+              setTimeout(() => {
+                disclaimer.style.transform = 'translateY(20px)';
+                disclaimer.style.transition = 'opacity 0.8s ease-in-out, transform 0.8s ease-in-out';
+
+                setTimeout(() => {
+                  disclaimer.style.opacity = '1';
+                  disclaimer.style.transform = 'translateY(0)';
+                }, 50);
+              }, 2800);
+            }
+
+            // Animate story sections last (3.2s)
+            storySections.forEach((section, index) => {
+              setTimeout(() => {
+                section.style.transform = 'translateY(20px)';
+                section.style.transition = 'opacity 0.8s ease-in-out, transform 0.8s ease-in-out';
+
+                setTimeout(() => {
+                  section.style.opacity = '1';
+                  section.style.transform = 'translateY(0)';
+                }, 50);
+              }, 3200 + (index * 200));
+            });
+          }
+
+          if (page.id === 'mascot-intro') {
+            // Override timing for mascot intro page - show text immediately
+            const textContent = page.querySelector('.text-content');
+            if (textContent) {
+              textContent.style.opacity = '1';
+              textContent.style.transform = 'translateY(0)';
+              textContent.style.transition = 'none';
+            }
+          }
+
+          if (page.id === 'money-intro') {
+            // Special handling for money-intro page - proper timing sequence
+            const highlightBox = page.querySelector('.highlight-box');
+            const storySections = page.querySelectorAll('.story-section');
+
+            // Animate highlight-box first (after cards are done - around 1.5s)
+            if (highlightBox) {
+              setTimeout(() => {
+                highlightBox.style.transform = 'translateY(20px)';
+                highlightBox.style.transition = 'opacity 0.8s ease-in-out, transform 0.8s ease-in-out';
+
+                setTimeout(() => {
+                  highlightBox.style.opacity = '1';
+                  highlightBox.style.transform = 'translateY(0)';
+                }, 50);
+              }, 1800); // Show after cards (1.2s) + buffer
+            }
+
+            // Animate story sections after highlight-box (around 2.8s)
+            storySections.forEach((section, index) => {
+              setTimeout(() => {
+                section.style.transform = 'translateY(20px)';
+                section.style.transition = 'opacity 0.8s ease-in-out, transform 0.8s ease-in-out';
+
+                setTimeout(() => {
+                  section.style.opacity = '1';
+                  section.style.transform = 'translateY(0)';
+                }, 50);
+              }, 2800 + (index * 200)); // Show after highlight-box + stagger
+            });
+          }
+
+          if (page.id === 'glossary') {
+            // Special handling for glossary page - show elements immediately when returning
+            const allElements = page.querySelectorAll('.card, .highlight-box, .story-section');
+            allElements.forEach(element => {
+              element.style.opacity = '1';
+              element.style.transform = 'translateY(0)';
+              element.style.transition = 'none';
+            });
+          }
+
+        }, 100);
+      }
+
+      // Function to show all elements immediately without animation
+      function showAllElementsImmediately(page) {
+        // Show all elements at once
+        const allElements = page.querySelectorAll('.section-header, .card, .highlight-box, .story-section, .stock-placeholder, .app-card, .risk-grid > div, .bidask-container, .apps-grid, .stock-grid, .risk-grid');
+
+        allElements.forEach(element => {
+          element.style.opacity = '1';
+          element.style.transform = 'translateY(0)';
+          element.style.transition = 'none';
+        });
+
+        // Mark page as viewed
+        page.classList.add('page-viewed');
+      }
+
+      pages.forEach(page => observer.observe(page));
+
+      // --- Enhanced Floating Icons Animation ---
+      const iconObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            const icons = entry.target.querySelectorAll('.floating-icon');
+            icons.forEach((icon, index) => {
+              // Staggered animation with different directions
+              const animationDelay = 800 + (index * 300); // Start after page content
+              const animationType = index % 4; // Cycle through 4 animation types
+
+              setTimeout(() => {
+                icon.style.opacity = '1';
+
+                // Apply different entrance animations
+                switch (animationType) {
+                  case 0:
+                    icon.style.animation = `floatInFromLeft 1s ease-out forwards, gentleFloat 4s ease-in-out infinite ${animationDelay + 1000}ms`;
+                    break;
+                  case 1:
+                    icon.style.animation = `floatInFromRight 1s ease-out forwards, gentleFloat 4s ease-in-out infinite ${animationDelay + 1000}ms`;
+                    break;
+                  case 2:
+                    icon.style.animation = `floatInFromTop 1s ease-out forwards, gentleFloat 4s ease-in-out infinite ${animationDelay + 1000}ms`;
+                    break;
+                  case 3:
+                    icon.style.animation = `floatInFromBottom 1s ease-out forwards, gentleFloat 4s ease-in-out infinite ${animationDelay + 1000}ms`;
+                    break;
+                }
+              }, animationDelay);
+            });
+          } else {
+            const icons = entry.target.querySelectorAll('.floating-icon');
+            icons.forEach(icon => {
+              icon.style.opacity = '0';
+              icon.style.animation = 'none';
+            });
+          }
+        });
+      }, {
+        root: scrollContainer,
+        threshold: 0.3
+      });
+
+      // Observe all pages for icon animations
+      pages.forEach(page => {
+        iconObserver.observe(page);
+      });
+
+      // --- Enhanced Scroll Animations ---
+      const scrollObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+          }
+        });
+      }, {
+        threshold: 0.3,
+        rootMargin: '0px 0px -100px 0px'
+      });
+
+      // Observe all floating icons
+      document.querySelectorAll('.floating-icon').forEach(icon => {
+        iconObserver.observe(icon);
+      });
+
+      // --- Smooth scroll for side-nav ---
+      navLinks.forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+          e.preventDefault();
+          const targetElement = document.querySelector(this.getAttribute('href'));
+          if (targetElement) {
+            targetElement.scrollIntoView({
+              behavior: 'smooth'
+            });
+          }
+        });
+      });
+
+      // --- Set first nav as active ---
+      if (navLinks.length > 0) {
+        navLinks[0].classList.add('active');
+      }
+
+      // --- Enhanced Bid-Ask Simulation ---
+      let orderBook = {};
+      const bidTable = document.getElementById('bid-table');
+      const askTable = document.getElementById('ask-table');
+      const lastPriceEl = document.getElementById('last-price');
+      const priceChangeEl = document.getElementById('price-change');
+
+      function resetOrderBook() {
+        orderBook = {
+          bids: [
+            { price: 18.60, volume: 380600 },
+            { price: 18.55, volume: 250000 },
+            { price: 18.50, volume: 200000 },
+            { price: 18.45, volume: 180000 },
+            { price: 18.40, volume: 150000 }
+          ],
+          asks: [
+            { price: 18.70, volume: 431400 },
+            { price: 18.75, volume: 300000 },
+            { price: 18.80, volume: 220000 },
+            { price: 18.85, volume: 190000 },
+            { price: 18.90, volume: 160000 }
+          ],
+          lastPrice: 18.65,
+          initialPrice: 18.65,
+          previousPrice: 18.65,
+        };
+      }
+
+      function updatePriceChange() {
+        const change = orderBook.lastPrice - orderBook.initialPrice;
+        const changePercent = (change / orderBook.initialPrice * 100);
+        const changeText = `${change >= 0 ? '+' : ''}${change.toFixed(2)} (${change >= 0 ? '+' : ''}${changePercent.toFixed(2)}%)`;
+
+        if (priceChangeEl) {
+          priceChangeEl.textContent = changeText;
+          priceChangeEl.className = change >= 0 ? 'price-change price-up' : 'price-change price-down';
+        }
+      }
+
+      function renderOrderBook() {
+        if (!bidTable || !askTable || !lastPriceEl) return;
+
+        // Render bid table with animation
+        bidTable.innerHTML = `<tr><th>ราคา</th><th>จำนวน</th></tr>` +
+          orderBook.bids.slice(0, 5).map((o, i) =>
+            `<tr class="order-row ${i === 0 ? 'highlight' : ''}">
+              <td style="color: var(--accent)">${o.price.toFixed(2)}</td>
+              <td>${o.volume.toLocaleString()}</td>
+            </tr>`
+          ).join('');
+
+        // Render ask table with animation
+        askTable.innerHTML = `<tr><th>ราคา</th><th>จำนวน</th></tr>` +
+          orderBook.asks.slice(0, 5).map((o, i) =>
+            `<tr class="order-row ${i === 0 ? 'highlight' : ''}">
+              <td style="color: #E74C3C">${o.price.toFixed(2)}</td>
+              <td>${o.volume.toLocaleString()}</td>
+            </tr>`
+          ).join('');
+
+        // Update price with animation
+        const priceChanged = orderBook.lastPrice !== orderBook.previousPrice;
+        if (priceChanged) {
+          lastPriceEl.className = orderBook.lastPrice > orderBook.previousPrice ? 'price-value price-up' : 'price-value price-down';
+          setTimeout(() => {
+            lastPriceEl.className = 'price-value';
+          }, 500);
+        }
+
+        lastPriceEl.textContent = orderBook.lastPrice.toFixed(2);
+        updatePriceChange();
+        orderBook.previousPrice = orderBook.lastPrice;
+      }
+
+      function simulateMarketActivity() {
+        if (!orderBook.bids || !orderBook.asks) return;
+
+        const random = Math.random();
+
+        if (random < 0.3) {
+          // Simulate buy pressure
+          const targetAsk = orderBook.asks[0];
+          if (targetAsk) {
+            targetAsk.volume -= Math.floor(Math.random() * 30000) + 10000;
+            if (targetAsk.volume <= 0) {
+              orderBook.lastPrice = orderBook.asks.shift().price;
+              // Add new ask level
+              const newPrice = orderBook.asks[orderBook.asks.length - 1].price + 0.05;
+              orderBook.asks.push({
+                price: newPrice,
+                volume: Math.floor(Math.random() * 200000) + 100000
+              });
+            }
+          }
+        } else if (random < 0.6) {
+          // Simulate sell pressure
+          const targetBid = orderBook.bids[0];
+          if (targetBid) {
+            targetBid.volume -= Math.floor(Math.random() * 30000) + 10000;
+            if (targetBid.volume <= 0) {
+              orderBook.lastPrice = orderBook.bids.shift().price;
+              // Add new bid level
+              const newPrice = orderBook.bids[orderBook.bids.length - 1].price - 0.05;
+              orderBook.bids.push({
+                price: newPrice,
+                volume: Math.floor(Math.random() * 200000) + 100000
+              });
+            }
+          }
+        } else {
+          // Random volume changes
+          orderBook.bids.forEach(bid => {
+            if (Math.random() < 0.3) {
+              bid.volume += Math.floor(Math.random() * 20000) - 10000;
+              bid.volume = Math.max(bid.volume, 10000);
+            }
+          });
+          orderBook.asks.forEach(ask => {
+            if (Math.random() < 0.3) {
+              ask.volume += Math.floor(Math.random() * 20000) - 10000;
+              ask.volume = Math.max(ask.volume, 10000);
+            }
+          });
+        }
+
+        renderOrderBook();
+      }
+
+      // Manual trading functions
+      function executeBuyOrder() {
+        if (!orderBook.asks.length) return;
+
+        // Simulate aggressive buy order
+        const buyVolume = Math.floor(Math.random() * 100000) + 50000;
+        orderBook.asks[0].volume -= buyVolume;
+
+        if (orderBook.asks[0].volume <= 0) {
+          orderBook.lastPrice = orderBook.asks.shift().price;
+          // Add new ask level
+          const newPrice = orderBook.asks[orderBook.asks.length - 1].price + 0.10;
+          orderBook.asks.push({
+            price: newPrice,
+            volume: Math.floor(Math.random() * 300000) + 100000
+          });
+        }
+        renderOrderBook();
+      }
+
+      function executeSellOrder() {
+        if (!orderBook.bids.length) return;
+
+        // Simulate aggressive sell order
+        const sellVolume = Math.floor(Math.random() * 100000) + 50000;
+        orderBook.bids[0].volume -= sellVolume;
+
+        if (orderBook.bids[0].volume <= 0) {
+          orderBook.lastPrice = orderBook.bids.shift().price;
+          // Add new bid level
+          const newPrice = orderBook.bids[orderBook.bids.length - 1].price - 0.10;
+          orderBook.bids.push({
+            price: newPrice,
+            volume: Math.floor(Math.random() * 300000) + 100000
+          });
+        }
+        renderOrderBook();
+      }
+
+      // Initialize and start auto-animation
+      resetOrderBook();
+      renderOrderBook();
+
+      // Auto-animate market activity every 2-4 seconds
+      let marketInterval;
+
+      function startMarketAnimation() {
+        marketInterval = setInterval(() => {
+          simulateMarketActivity();
+        }, Math.random() * 2000 + 2000); // Random interval between 2-4 seconds
+      }
+
+      function stopMarketAnimation() {
+        if (marketInterval) {
+          clearInterval(marketInterval);
+        }
+      }
+
+      // Manual trading button events
+      const manualBuyBtn = document.getElementById('manual-buy-btn');
+      const manualSellBtn = document.getElementById('manual-sell-btn');
+
+      if (manualBuyBtn) {
+        manualBuyBtn.addEventListener('click', () => {
+          executeBuyOrder();
+          // Add visual feedback
+          manualBuyBtn.style.transform = 'scale(0.95)';
+          setTimeout(() => {
+            manualBuyBtn.style.transform = '';
+          }, 150);
+        });
+      }
+
+      if (manualSellBtn) {
+        manualSellBtn.addEventListener('click', () => {
+          executeSellOrder();
+          // Add visual feedback
+          manualSellBtn.style.transform = 'scale(0.95)';
+          setTimeout(() => {
+            manualSellBtn.style.transform = '';
+          }, 150);
+        });
+      }
+
+      // Start animation when bidask section is visible
+      const bidaskSection = document.getElementById('bidask');
+      if (bidaskSection) {
+        const bidaskObserver = new IntersectionObserver((entries) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              startMarketAnimation();
+            } else {
+              stopMarketAnimation();
+            }
+          });
+        }, { threshold: 0.5 });
+
+        bidaskObserver.observe(bidaskSection);
+      }
+
+      // Card interactive features
+      function createRipple(event) {
+        const card = event.currentTarget;
+        const ripple = document.createElement('span');
+        const rect = card.getBoundingClientRect();
+        const size = Math.max(rect.width, rect.height);
+        const x = event.clientX - rect.left - size / 2;
+        const y = event.clientY - rect.top - size / 2;
+
+        ripple.style.width = ripple.style.height = size + 'px';
+        ripple.style.left = x + 'px';
+        ripple.style.top = y + 'px';
+        ripple.classList.add('ripple');
+
+        card.appendChild(ripple);
+
+        setTimeout(() => {
+          ripple.remove();
+        }, 600);
+      }
+
+      // Card hover effects only (no click expansion)
+      document.querySelectorAll('.card').forEach(card => {
+        // Just hover effects, no click functionality
+      });
+
+      // Add card pulse animation
+      const style = document.createElement('style');
+      style.textContent = `
+        @keyframes cardPulse {
+          0% { transform: scale(1); }
+          50% { transform: scale(1.05); }
+          100% { transform: scale(1); }
+        }
+        
+        @keyframes fadeInUp {
+          from {
+            opacity: 0;
+            transform: translateY(20px);
+          }
+          to {
+            opacity: 1;
+            transform: translateY(0);
+          }
+        }
+        
+
+        /* Book-style typography */
+        .book-content {
+          font-family: 'IBM Plex Sans Thai', serif;
+          line-height: 1.7;
+          text-align: justify;
+        }
+
+        .book-quote {
+          font-style: italic;
+          color: #666;
+          border-left: 3px solid var(--primary);
+          padding-left: 20px;
+          margin: 20px 0;
+          background: rgba(255, 107, 53, 0.05);
+          padding: 15px 20px;
+          border-radius: 0 10px 10px 0;
+        }
+
+        .book-chapter {
+          background: linear-gradient(135deg, rgba(255, 255, 255, 0.9) 0%, rgba(248, 249, 250, 0.9) 100%);
+          border: 1px solid rgba(0, 0, 0, 0.1);
+          border-radius: 15px;
+          padding: 25px;
+          margin: 20px 0;
+          box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        /* 3D Floating Icons with Canva-style animations */
+        .floating-icon {
+          opacity: 0;
+          transform: translateY(20px) scale(0.8);
+          animation: floatIcon 4s ease-in-out infinite;
+          transition: all 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .floating-icon.visible {
+          opacity: 1;
+          transform: translateY(0) scale(1);
+        }
+
+        .floating-icon:hover {
+          transform: scale(1.15) translateY(-15px) !important;
+          filter: drop-shadow(0 20px 40px rgba(0,0,0,0.7)) !important;
+          animation-play-state: paused;
+        }
+
+        @keyframes floatIcon {
+          0%, 100% { 
+            transform: translateY(0px) rotate(var(--rotation, 0deg)); 
+          }
+          50% { 
+            transform: translateY(-15px) rotate(var(--rotation, 0deg)); 
+          }
+        }
+
+        /* Canva-style entrance animations */
+        @keyframes floatInFromRight {
+          0% {
+            opacity: 0;
+            transform: translateX(100px) translateY(20px) rotate(45deg) scale(0.5);
+          }
+          50% {
+            opacity: 0.7;
+            transform: translateX(-10px) translateY(-5px) rotate(-5deg) scale(1.1);
+          }
+          100% {
+            opacity: 1;
+            transform: translateX(0) translateY(0) rotate(0deg) scale(1);
+          }
+        }
+
+        @keyframes floatInFromLeft {
+          0% {
+            opacity: 0;
+            transform: translateX(-100px) translateY(20px) rotate(-45deg) scale(0.5);
+          }
+          50% {
+            opacity: 0.7;
+            transform: translateX(10px) translateY(-5px) rotate(5deg) scale(1.1);
+          }
+          100% {
+            opacity: 1;
+            transform: translateX(0) translateY(0) rotate(0deg) scale(1);
+          }
+        }
+
+        @keyframes floatInFromBottom {
+          0% {
+            opacity: 0;
+            transform: translateY(100px) rotate(30deg) scale(0.3);
+          }
+          50% {
+            opacity: 0.8;
+            transform: translateY(-10px) rotate(-10deg) scale(1.2);
+          }
+          100% {
+            opacity: 1;
+            transform: translateY(0) rotate(0deg) scale(1);
+          }
+        }
+
+        @keyframes floatInFromTop {
+          0% {
+            opacity: 0;
+            transform: translateY(-100px) rotate(-30deg) scale(0.3);
+          }
+          50% {
+            opacity: 0.8;
+            transform: translateY(10px) rotate(10deg) scale(1.2);
+          }
+          100% {
+            opacity: 1;
+            transform: translateY(0) rotate(0deg) scale(1);
+          }
+        }
+
+        @keyframes bounceIn {
+          0% {
+            opacity: 0;
+            transform: scale(0.3) rotate(-180deg);
+          }
+          50% {
+            opacity: 1;
+            transform: scale(1.2) rotate(-10deg);
+          }
+          70% {
+            transform: scale(0.9) rotate(5deg);
+          }
+          100% {
+            opacity: 1;
+            transform: scale(1) rotate(0deg);
+          }
+        }
+
+        @keyframes wiggle {
+          0%, 100% { transform: rotate(0deg); }
+          25% { transform: rotate(5deg); }
+          75% { transform: rotate(-5deg); }
+        }
+
+        /* Text and Content Animations */
+        @keyframes slideInFromTop {
+          0% {
+            opacity: 0;
+            transform: translateY(-50px) scale(0.9);
+          }
+          100% {
+            opacity: 1;
+            transform: translateY(0) scale(1);
+          }
+        }
+
+        @keyframes slideInFromBottom {
+          0% {
+            opacity: 0;
+            transform: translateY(50px) scale(0.9);
+          }
+          100% {
+            opacity: 1;
+            transform: translateY(0) scale(1);
+          }
+        }
+
+        @keyframes slideInFromLeft {
+          0% {
+            opacity: 0;
+            transform: translateX(-50px) scale(0.9);
+          }
+          100% {
+            opacity: 1;
+            transform: translateX(0) scale(1);
+          }
+        }
+
+        @keyframes slideInFromRight {
+          0% {
+            opacity: 0;
+            transform: translateX(50px) scale(0.9);
+          }
+          100% {
+            opacity: 1;
+            transform: translateX(0) scale(1);
+          }
+        }
+
+        @keyframes bounceInScale {
+          0% {
+            opacity: 0;
+            transform: scale(0.3) rotate(-10deg);
+          }
+          50% {
+            opacity: 0.8;
+            transform: scale(1.1) rotate(5deg);
+          }
+          100% {
+            opacity: 1;
+            transform: scale(1) rotate(0deg);
+          }
+        }
+
+        @keyframes fadeInUp {
+          0% {
+            opacity: 0;
+            transform: translateY(20px);
+          }
+          100% {
+            opacity: 1;
+            transform: translateY(0);
+          }
+        }
+
+        @keyframes fadeInDown {
+          0% {
+            opacity: 0;
+            transform: translateY(-30px);
+          }
+          100% {
+            opacity: 1;
+            transform: translateY(0);
+          }
+        }
+
+        @keyframes zoomIn {
+          0% {
+            opacity: 0;
+            transform: scale(0.5);
+          }
+          100% {
+            opacity: 1;
+            transform: scale(1);
+          }
+        }
+
+        @keyframes rotateIn {
+          0% {
+            opacity: 0;
+            transform: rotate(-180deg) scale(0.5);
+          }
+          100% {
+            opacity: 1;
+            transform: rotate(0deg) scale(1);
+          }
+        }
+
+        /* Page-specific animations - no conflicts */
+        .page-animate .section-header {
+          animation: none;
+        }
+
+        .page-animate .section-header h2 {
+          animation: none;
+        }
+
+        .page-animate .section-header p {
+          animation: none;
+        }
+
+        .page-animate .cards-grid {
+          animation: fadeInUp 1s ease-out 0.6s both;
+        }
+
+        .page-animate .card {
+          animation: fadeInUp 1s ease-in-out both;
+        }
+
+        .page-animate .card:nth-child(1) { animation-delay: 0.6s; }
+        .page-animate .card:nth-child(2) { animation-delay: 0.8s; }
+        .page-animate .card:nth-child(3) { animation-delay: 1s; }
+        .page-animate .card:nth-child(4) { animation-delay: 1.2s; }
+        .page-animate .card:nth-child(5) { animation-delay: 1.4s; }
+        .page-animate .card:nth-child(6) { animation-delay: 1.6s; }
+
+        .page-animate .highlight-box {
+          animation: fadeInUp 1.2s ease-in-out 0.8s both;
+        }
+
+        .page-animate .apps-grid {
+          animation: fadeInUp 1.2s ease-in-out 0.6s both;
+        }
+
+        .page-animate .app-card {
+          animation: fadeInUp 1s ease-in-out both;
+        }
+
+        .page-animate .app-card:nth-child(1) { animation-delay: 0.6s; }
+        .page-animate .app-card:nth-child(2) { animation-delay: 0.8s; }
+
+        .page-animate .bidask-container {
+          animation: fadeInUp 1.2s ease-in-out 0.8s both;
+        }
+
+        .page-animate .stock-grid {
+          animation: fadeInUp 1.2s ease-in-out 0.6s both;
+        }
+
+        .page-animate .stock-placeholder {
+          animation: fadeInUp 1s ease-in-out both;
+        }
+
+        .page-animate .stock-placeholder:nth-child(1) { animation-delay: 0.8s; }
+        .page-animate .stock-placeholder:nth-child(2) { animation-delay: 1s; }
+        .page-animate .stock-placeholder:nth-child(3) { animation-delay: 1.2s; }
+        .page-animate .stock-placeholder:nth-child(4) { animation-delay: 1.4s; }
+        .page-animate .stock-placeholder:nth-child(5) { animation-delay: 1.6s; }
+        .page-animate .stock-placeholder:nth-child(6) { animation-delay: 1.8s; }
+        .page-animate .stock-placeholder:nth-child(7) { animation-delay: 2s; }
+        .page-animate .stock-placeholder:nth-child(8) { animation-delay: 2.2s; }
+
+        .page-animate .risk-grid {
+          animation: fadeInUp 1.2s ease-in-out 0.6s both;
+        }
+
+        .page-animate .risk-grid > div {
+          animation: fadeInUp 1s ease-in-out both;
+        }
+
+        .page-animate .risk-grid > div:nth-child(2) {
+          animation: fadeInUp 1s ease-in-out 0.4s both;
+        }
+
+        /* Hero page special animations */
+        #hero .hero-title {
+          animation: bounceInScale 1.5s ease-out 0.5s both;
+        }
+
+        #hero .section-subtitle {
+          animation: fadeInUp 1s ease-out 1s both;
+        }
+
+        #hero .mascot-wrapper {
+          animation: rotateIn 2s ease-out 0.2s both;
+        }
+
+        /* Mascot intro page */
+        #mascot-intro .mascot-container {
+          animation: slideInFromLeft 1.5s ease-out 0.5s both;
+        }
+
+        #mascot-intro .text-content {
+          animation: slideInFromRight 1.5s ease-out 0.8s both;
+        }
+
+        #mascot-intro .text-content h2 {
+          animation: bounceInScale 1.2s ease-out 1.2s both;
+        }
+
+        #mascot-intro .text-content p {
+          animation: fadeInUp 1s ease-out 1.4s both;
+        }
+
+        /* Clean page animations - no conflicts */
+        .page-animate .fade-in {
+          opacity: 0;
+          transform: translateY(30px);
+          animation: fadeInUp 1s ease-out 0.5s both;
+        }
+
+        .page-animate .stagger-children > * {
+          opacity: 0;
+          transform: translateY(20px);
+          animation: fadeInUp 0.8s ease-out both;
+        }
+
+        .page-animate .stagger-children > *:nth-child(1) { animation-delay: 0.6s; }
+        .page-animate .stagger-children > *:nth-child(2) { animation-delay: 0.8s; }
+        .page-animate .stagger-children > *:nth-child(3) { animation-delay: 1s; }
+        .page-animate .stagger-children > *:nth-child(4) { animation-delay: 1.2s; }
+        .page-animate .stagger-children > *:nth-child(5) { animation-delay: 1.4s; }
+        .page-animate .stagger-children > *:nth-child(6) { animation-delay: 1.6s; }
+        .page-animate .stagger-children > *:nth-child(7) { animation-delay: 1.8s; }
+        .page-animate .stagger-children > *:nth-child(8) { animation-delay: 2s; }
+        
+        /* Special timing for money-intro page elements */
+        .page#money-intro .highlight-box {
+          transition: opacity 0.8s ease-in-out, transform 0.8s ease-in-out;
+        }
+        
+        .page#money-intro .story-section {
+          transition: opacity 0.8s ease-in-out, transform 0.8s ease-in-out;
+        }
+        
+        /* Footer page - hide elements initially for proper animation sequence */
+        .page#footer-page .card,
+        .page#footer-page .experience-section,
+        .page#footer-page .highlight-box,
+        .page#footer-page .story-section,
+        .page#footer-page .book-content {
+          opacity: 0;
+          transform: translateY(20px);
+        }
+
+        /* Text typing animation */
+        @keyframes typeWriter {
+          from { width: 0; }
+          to { width: 100%; }
+        }
+
+        @keyframes blinkCursor {
+          from, to { border-color: transparent; }
+          50% { border-color: var(--primary); }
+        }
+
+        /* Pulse animation for important elements */
+        @keyframes pulse {
+          0%, 100% { transform: scale(1); }
+          50% { transform: scale(1.05); }
+        }
+
+        .pulse {
+          animation: pulse 2s infinite;
+        }
+
+        /* Shake animation for attention */
+        @keyframes shake {
+          0%, 100% { transform: translateX(0); }
+          10%, 30%, 50%, 70%, 90% { transform: translateX(-5px); }
+          20%, 40%, 60%, 80% { transform: translateX(5px); }
+        }
+
+        .shake {
+          animation: shake 0.5s ease-in-out;
+        }
+
+        /* Unique animations for each page type */
+        @keyframes slideInFromTopLeft {
+          0% {
+            opacity: 0;
+            transform: translate(-50px, -50px) scale(0.8);
+          }
+          100% {
+            opacity: 1;
+            transform: translate(0, 0) scale(1);
+          }
+        }
+
+        @keyframes slideInFromTopRight {
+          0% {
+            opacity: 0;
+            transform: translate(50px, -50px) scale(0.8);
+          }
+          100% {
+            opacity: 1;
+            transform: translate(0, 0) scale(1);
+          }
+        }
+
+        @keyframes slideInFromBottomLeft {
+          0% {
+            opacity: 0;
+            transform: translate(-50px, 50px) scale(0.8);
+          }
+          100% {
+            opacity: 1;
+            transform: translate(0, 0) scale(1);
+          }
+        }
+
+        @keyframes slideInFromBottomRight {
+          0% {
+            opacity: 0;
+            transform: translate(50px, 50px) scale(0.8);
+          }
+          100% {
+            opacity: 1;
+            transform: translate(0, 0) scale(1);
+          }
+        }
+
+        @keyframes flipIn {
+          0% {
+            opacity: 0;
+            transform: rotateY(-90deg) scale(0.8);
+          }
+          100% {
+            opacity: 1;
+            transform: rotateY(0deg) scale(1);
+          }
+        }
+
+        @keyframes slideInFromCenter {
+          0% {
+            opacity: 0;
+            transform: scale(0.5) rotate(180deg);
+          }
+          100% {
+            opacity: 1;
+            transform: scale(1) rotate(0deg);
+          }
+        }
+
+        @keyframes waveIn {
+          0% {
+            opacity: 0;
+            transform: translateY(30px) rotate(-5deg);
+          }
+          50% {
+            opacity: 0.8;
+            transform: translateY(-10px) rotate(2deg);
+          }
+          100% {
+            opacity: 1;
+            transform: translateY(0) rotate(0deg);
+          }
+        }
+
+        /* Smooth and reliable page-specific animations */
+        #what-is-stock.page-animate .section-header {
+          animation: none;
+        }
+
+        #money-intro.page-animate .section-header {
+          animation: none;
+        }
+
+        #apps.page-animate .section-header {
+          animation: none;
+        }
+
+        #bidask.page-animate .section-header {
+          animation: none;
+        }
+
+        #investor-types.page-animate .section-header {
+          animation: none;
+        }
+
+        #international-trading.page-animate .section-header {
+          animation: none;
+        }
+
+        #tax-guide.page-animate .section-header {
+          animation: none;
+        }
+
+        #stock-selection.page-animate .section-header {
+          animation: none;
+        }
+
+        #etf-dividend.page-animate .section-header {
+          animation: none;
+        }
+
+        #growth-stocks.page-animate .section-header {
+          animation: none;
+        }
+
+        #risk-management.page-animate .section-header {
+          animation: none;
+        }
+
+        /* Smooth text animations for all pages */
+        .page-animate .section-header h2 {
+          animation: none;
+        }
+
+        .page-animate .section-header p {
+          animation: none;
+        }
+
+        /* Show text normally, only hide animated elements */
+        .section-header h2,
+        .section-header p {
+          opacity: 1 !important;
+          visibility: visible !important;
+          display: block !important;
+        }
+
+        /* Show section headers normally */
+        .section-header {
+          opacity: 1 !important;
+          visibility: visible !important;
+          display: block !important;
+        }
+
+        /* Hide only cards that should animate */
+        .page:not(.page-animate) .card {
+          opacity: 0;
+          visibility: visible;
+          display: block;
+        }
+
+        /* Hide only highlight boxes that should animate */
+        .page:not(.page-animate) .highlight-box {
+          opacity: 0;
+          visibility: visible;
+          display: block;
+        }
+
+        /* Hide only story sections that should animate */
+        .page:not(.page-animate) .story-section {
+          opacity: 0;
+          visibility: visible;
+          display: block;
+        }
+
+        /* Hide only stock placeholders that should animate */
+        .page:not(.page-animate) .stock-placeholder {
+          opacity: 0;
+          visibility: visible;
+          display: block;
+        }
+
+        /* Hide only app cards that should animate */
+        .page:not(.page-animate) .app-card {
+          opacity: 0;
+          visibility: visible;
+          display: block;
+        }
+
+        /* Hide only risk grid divs that should animate */
+        .page:not(.page-animate) .risk-grid > div {
+          opacity: 0;
+          visibility: visible;
+          display: block;
+        }
+
+        /* Hide only bidask container that should animate */
+        .page:not(.page-animate) .bidask-container {
+          opacity: 0;
+          visibility: visible;
+          display: block;
+        }
+
+        /* Hide only apps grid that should animate */
+        .page:not(.page-animate) .apps-grid {
+          opacity: 0;
+          visibility: visible;
+          display: block;
+        }
+
+        /* Hide only stock grid that should animate */
+        .page:not(.page-animate) .stock-grid {
+          opacity: 0;
+          visibility: visible;
+          display: block;
+        }
+
+        /* Hide only risk grid that should animate */
+        .page:not(.page-animate) .risk-grid {
+          opacity: 0;
+          visibility: visible;
+          display: block;
+        }
+
+        /* Hide only book content that should animate */
+        .page:not(.page-animate) .book-content {
+          opacity: 0;
+          visibility: visible;
+          display: block;
+        }
+
+        /* Hide only experience sections that should animate */
+        .page:not(.page-animate) .experience-section {
+          opacity: 0;
+          visibility: visible;
+          display: block;
+        }
+
+        /* Money-intro page - hide elements initially, then show with animation */
+        .page#money-intro .highlight-box,
+        .page#money-intro .story-section {
+          opacity: 0;
+          transform: translateY(20px);
+        }
+        
+        .page#money-intro:not(.page-animate) .card {
+          opacity: 0;
+          transform: translateY(20px);
+        }
+        
+        .page#money-intro.page-animate .card {
+          opacity: 1;
+          transform: translateY(0);
+          transition: opacity 0.5s ease-in-out, transform 0.5s ease-in-out;
+        }
+
+        /* Glossary page - show elements normally when returning */
+        .page#glossary.page-viewed .card,
+        .page#glossary.page-viewed .highlight-box,
+        .page#glossary.page-viewed .story-section {
+          opacity: 1 !important;
+          transform: translateY(0) !important;
+          transition: none !important;
+        }
+
+
+        /* Enhanced Card Hover Effects */
+        .card:hover {
+          transform: translateY(-12px) scale(1.03);
+          box-shadow: 0 25px 50px rgba(44, 62, 80, 0.2);
+          border-color: rgba(255, 107, 53, 0.4);
+        }
+
+        .highlight-box:hover {
+          transform: translateY(-5px);
+          box-shadow: 0 15px 35px rgba(255, 107, 53, 0.2);
+        }
+
+        .stock-placeholder:hover {
+          transform: translateY(-10px) scale(1.03);
+          box-shadow: 0 20px 40px rgba(44, 62, 80, 0.2);
+          border-color: rgba(255, 107, 53, 0.4);
+        }
+      `;
+      document.head.appendChild(style);
+    });
+  </script>
+
+</body>
+
+</html>
