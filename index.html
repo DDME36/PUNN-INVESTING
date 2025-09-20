@@ -3,7 +3,10 @@
 
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
   <title>PUNN Investor | The Ultimate Investment Guidebook</title>
   <meta name="description"
     content="คู่มือลงทุนหุ้นต่างประเทศฉบับสมบูรณ์ในรูปแบบ Interactive Guidebook ที่รวมทุกสิ่งที่คุณต้องรู้ไว้ในที่เดียว">
@@ -541,6 +544,7 @@
       border-radius: 50%;
       transition: all 0.3s ease;
       position: relative;
+      cursor: pointer;
     }
 
     .side-nav a:hover {
@@ -1458,10 +1462,14 @@
     }
 
     @media (max-width: 1024px) {
+      html {
+        font-size: 15px;
+      }
 
       .section-header h2,
       #hero .hero-title {
         font-size: 2.5rem;
+        line-height: 1.2;
       }
 
       #mascot-intro .content-wrapper {
@@ -1502,6 +1510,14 @@
       .page {
         padding: 40px 15px;
       }
+
+      .section-header {
+        margin-bottom: 40px;
+      }
+
+      .section-header p {
+        font-size: 1.1rem;
+      }
     }
 
     @media (max-width: 768px) {
@@ -1521,6 +1537,16 @@
       .side-nav a {
         width: 8px;
         height: 8px;
+      }
+
+      .highlight-box {
+        padding: 20px;
+        margin-top: 20px;
+      }
+
+      .story-section {
+        padding: 20px;
+        margin-top: 20px;
       }
 
       .side-nav a:hover .tooltip {
@@ -1612,6 +1638,29 @@
         height: 6px;
       }
 
+      .card-title {
+        font-size: 1.2rem;
+      }
+
+      .card-description {
+        font-size: 0.9rem;
+      }
+
+      .story-section {
+        padding: 15px;
+        margin-top: 15px;
+      }
+
+      .apps-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+      }
+
+      .risk-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+      }
+
       .card {
         padding: 15px;
       }
@@ -1630,10 +1679,12 @@
     @media (min-width: 768px) and (max-width: 1024px) and (orientation: portrait) {
       .cards-grid {
         grid-template-columns: 1fr 1fr;
+        gap: 20px;
       }
 
       .stock-grid {
         grid-template-columns: repeat(3, 1fr);
+        gap: 15px;
       }
 
       .floating-icon {
@@ -1645,20 +1696,42 @@
         max-width: 45px !important;
         max-height: 45px !important;
       }
+
+      .page {
+        padding: 50px 20px;
+      }
+
+      .section-header h2 {
+        font-size: 2.3rem;
+      }
+
+      .card {
+        padding: 25px;
+      }
     }
 
     @media (min-width: 768px) and (max-width: 1024px) and (orientation: landscape) {
       .cards-grid {
         grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
       }
 
       .stock-grid {
         grid-template-columns: repeat(4, 1fr);
+        gap: 15px;
       }
 
       .floating-icon {
         display: block !important;
         transform: scale(0.8);
+      }
+
+      .page {
+        padding: 40px 20px;
+      }
+
+      .section-header h2 {
+        font-size: 2.2rem;
       }
     }
 
@@ -1681,6 +1754,24 @@
       .floating-icon {
         display: none !important;
       }
+
+      /* Increase touch targets */
+      .side-nav a {
+        min-width: 44px;
+        min-height: 44px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .card {
+        cursor: pointer;
+      }
+
+      .bidask-btn {
+        min-height: 44px;
+        padding: 12px 20px;
+      }
     }
 
     /* High DPI displays */
@@ -1689,6 +1780,34 @@
       .floating-icon img {
         image-rendering: -webkit-optimize-contrast;
         image-rendering: crisp-edges;
+      }
+    }
+
+    /* Landscape phone orientation */
+    @media (max-width: 768px) and (orientation: landscape) {
+      .page {
+        padding: 20px 15px;
+      }
+
+      .section-header h2 {
+        font-size: 1.8rem;
+      }
+
+      .cards-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 15px;
+      }
+
+      .stock-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      #hero .hero-title {
+        font-size: 1.8rem;
+      }
+
+      #hero .mascot {
+        width: 200px;
       }
     }
   </style>
