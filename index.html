@@ -307,11 +307,25 @@
       width: 100%;
       height: 100vh;
       overflow-y: auto;
-      scroll-snap-type: none;
+      scroll-snap-type: y mandatory;
       -webkit-overflow-scrolling: touch;
       scrollbar-width: none;
       -ms-overflow-style: none;
       overscroll-behavior: contain;
+    }
+
+    /* iPad และมือถือ: ปิด scroll-snap */
+    @media (max-width: 1024px) {
+      main#scroll-container {
+        scroll-snap-type: none;
+      }
+    }
+
+    /* Desktop: เปิด scroll-snap แบบ mandatory (เลื่อนง่าย ไปทีละหน้า) */
+    @media (min-width: 1025px) {
+      main#scroll-container {
+        scroll-snap-type: y mandatory;
+      }
     }
 
     main#scroll-container::-webkit-scrollbar {
@@ -322,7 +336,8 @@
       width: 100%;
       min-height: 100vh;
       height: auto;
-      scroll-snap-align: none;
+      scroll-snap-align: start;
+      scroll-snap-stop: normal;
       position: relative;
       display: flex;
       flex-direction: column;
@@ -333,19 +348,31 @@
       box-sizing: border-box;
     }
 
-    @media (max-width: 1024px) {
+    /* Desktop: เปิด scroll-snap แบบ mandatory */
+    @media (min-width: 1025px) {
+      .page {
+        scroll-snap-align: start;
+        scroll-snap-stop: always;
+      }
+    }
+
+    /* iPad: ปิด scroll-snap */
+    @media (min-width: 768px) and (max-width: 1024px) {
       .page {
         min-height: 100vh;
         padding: 50px 20px;
         justify-content: center;
+        scroll-snap-align: none;
       }
     }
 
-    @media (max-width: 768px) {
+    /* Mobile: ปิด scroll-snap */
+    @media (max-width: 767px) {
       .page {
         min-height: auto;
         padding: 40px 15px;
         justify-content: flex-start;
+        scroll-snap-align: none;
       }
     }
 
@@ -622,6 +649,32 @@
       background: var(--primary);
       transform: scale(1.4);
       box-shadow: 0 0 12px rgba(255, 107, 53, 0.5);
+    }
+
+    /* iPad: ทำให้เล็กลงและไม่ต้องใหญ่เกินไป */
+    @media (min-width: 768px) and (max-width: 1024px) {
+      .side-nav {
+        left: 15px;
+        gap: 10px;
+      }
+
+      .side-nav a {
+        width: 8px;
+        height: 8px;
+      }
+
+      .side-nav a:hover {
+        transform: scale(1.2);
+      }
+
+      .side-nav a.active {
+        transform: scale(1.3);
+      }
+
+      .side-nav a .tooltip {
+        display: none;
+        /* ซ่อน tooltip บน iPad */
+      }
     }
 
     .side-nav a .tooltip {
@@ -1752,18 +1805,26 @@
       }
 
       .side-nav {
-        left: 8px;
-        gap: 6px;
+        left: 10px;
+        gap: 8px;
       }
 
       .side-nav a {
-        width: 10px;
-        height: 10px;
-        min-width: 40px;
-        min-height: 40px;
+        width: 6px;
+        height: 6px;
+        min-width: 36px;
+        min-height: 36px;
         display: flex;
         align-items: center;
         justify-content: center;
+      }
+
+      .side-nav a:hover {
+        transform: scale(1);
+      }
+
+      .side-nav a.active {
+        transform: scale(1);
       }
 
       .highlight-box {
@@ -1892,18 +1953,26 @@
       }
 
       .side-nav {
-        left: 5px;
-        gap: 4px;
+        left: 8px;
+        gap: 6px;
       }
 
       .side-nav a {
-        width: 8px;
-        height: 8px;
-        min-width: 36px;
-        min-height: 36px;
+        width: 5px;
+        height: 5px;
+        min-width: 32px;
+        min-height: 32px;
         display: flex;
         align-items: center;
         justify-content: center;
+      }
+
+      .side-nav a:hover {
+        transform: scale(1);
+      }
+
+      .side-nav a.active {
+        transform: scale(1);
       }
 
       .card-title {
@@ -2340,12 +2409,15 @@
       }
 
       .side-nav {
-        left: 3px;
+        left: 5px;
+        gap: 5px;
       }
 
       .side-nav a {
-        min-width: 32px;
-        min-height: 32px;
+        width: 4px;
+        height: 4px;
+        min-width: 28px;
+        min-height: 28px;
       }
     }
   </style>
